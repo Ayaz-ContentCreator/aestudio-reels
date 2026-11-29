@@ -165,14 +165,6 @@ def check():
             tok = page_token()
             j = graph("GET", page, fields="name,link", access_token=tok)
             log(f"facebook OK: page '{j.get('name')}' {j.get('link', '')}")
-            for label, t in (("FB_PAGE_TOKEN", ENV("FB_PAGE_TOKEN")), ("page token in use", tok)):
-                try:
-                    d = graph("GET", "debug_token", input_token=t, access_token=t).get("data", {})
-                    exp = d.get("expires_at", 0)
-                    when = "never" if not exp else dt.datetime.fromtimestamp(exp, dt.timezone.utc).isoformat()
-                    log(f"  {label}: type={d.get('type')} expires={when} valid={d.get('is_valid')}")
-                except Exception as e:
-                    log(f"  {label}: expiry check failed: {e}")
             if ig:
                 j = graph("GET", ig, fields="username,followers_count", access_token=tok)
                 log(f"instagram OK: @{j.get('username')} ({j.get('followers_count')} followers)")
