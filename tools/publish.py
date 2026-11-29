@@ -12,6 +12,8 @@ Queue: posts/queue/<id>.json
 }
 Results go to posts/done/<id>.json. A network whose secrets are missing is skipped (status "skipped").
 Secrets (env): FB_PAGE_ID, FB_PAGE_TOKEN, IG_USER_ID, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
+FB_PAGE_TOKEN can be a Page token or a never-expiring system-user token (swapped for the Page token at run time).
+`python3 tools/publish.py --check` only reads (page name, IG username, YouTube token) and posts nothing.
 """
 import datetime as dt
 import glob
@@ -23,7 +25,7 @@ import time
 
 import requests
 
-GRAPH = "https://graph.facebook.com/v21.0"
+GRAPH = "https://graph.facebook.com/v24.0"
 ENV = os.environ.get
 
 
@@ -31,17 +33,46 @@ def log(*a):
     print(*a, flush=True)
 
 
+def mask(value):
+    """Hide a derived secret (not itself a GitHub secret) from the Actions log."""
+    if value and os.environ.get("GITHUB_ACTIONS"):
+        print(f"::add-mask::{value}", flush=True)
+
+
+_PAGE_TOKEN = None
+
+
+def page_token():
+    """FB_PAGE_TOKEN may be a Page token or a (never-expiring) system-user token.
+    For a system-user token, swap it for the Page's own token, which then never expires either."""
+    global _PAGE_TOKEN
+    if _PAGE_TOKEN is None:
+        tok, page = ENV("FB_PAGE_TOKEN"), ENV("FB_PAGE_ID")
+        _PAGE_TOKEN = tok
+        if tok and page:
+            try:
+                _PAGE_TOKEN = graph("GET", page, fields="access_token", access_token=tok).get("access_token") or tok
+            except Exception as e:
+                log("page token lookup failed, using FB_PAGE_TOKEN as is:", e)
+        mask(_PAGE_TOKEN)
+    return _PAGE_TOKEN
+
+
 def graph(method, path, **params):
-    r = requests.request(method, f"{GRAPH}/{path}", data=params if method == "POST" else None,
-                         params=params if method == "GET" else None, timeout=120)
-    j = r.json()
+    try:
+        r = requests.request(method, f"{GRAPH}/{path}", data=params if method == "POST" else None,
+                             params=params if method == "GET" else None, timeout=120)
+        j = r.json()
+    except Exception as e:  # never let a URL with a token reach the log
+        raise RuntimeError(f"Graph {path}: {type(e).__name__}") from None
     if r.status_code >= 400 or "error" in j:
         raise RuntimeError(f"Graph {path}: {j.get('error', j)}")
     return j
 
 
 def post_instagram(p):
-    ig, tok = ENV("IG_USER_ID"), ENV("FB_PAGE_TOKEN")
+    ig = ENV("IG_USER_ID")
+    tok = page_token() if ENV("FB_PAGE_TOKEN") else None
     if not (ig and tok):
         return {"status": "skipped", "reason": "IG_USER_ID / FB_PAGE_TOKEN not set"}
     c = graph("POST", f"{ig}/media", media_type="REELS", video_url=p["video_url"],
@@ -66,7 +97,8 @@ def post_instagram(p):
 
 
 def post_facebook(p):
-    page, tok = ENV("FB_PAGE_ID"), ENV("FB_PAGE_TOKEN")
+    page = ENV("FB_PAGE_ID")
+    tok = page_token() if ENV("FB_PAGE_TOKEN") else None
     if not (page and tok):
         return {"status": "skipped", "reason": "FB_PAGE_ID / FB_PAGE_TOKEN not set"}
     st = graph("POST", f"{page}/video_reels", upload_phase="start", access_token=tok)
@@ -94,6 +126,7 @@ def post_youtube(p):
         "client_id": cid, "client_secret": sec, "refresh_token": ref, "grant_type": "refresh_token"}).json()
     if "access_token" not in t:
         raise RuntimeError(f"YouTube token: {t}")
+    mask(t["access_token"])
     auth = {"Authorization": f"Bearer {t['access_token']}"}
     y = p.get("youtube", {})
     meta = {"snippet": {"title": y.get("title", p["id"])[:100], "description": p.get("caption", "")[:4900],
@@ -123,10 +156,48 @@ def post_youtube(p):
             "privacy": j.get("status", {}).get("privacyStatus")}
 
 
+def check():
+    """Read-only key check: never posts anything."""
+    ok = True
+    page, ig = ENV("FB_PAGE_ID"), ENV("IG_USER_ID")
+    if ENV("FB_PAGE_TOKEN") and page:
+        try:
+            tok = page_token()
+            j = graph("GET", page, fields="name,link", access_token=tok)
+            log(f"facebook OK: page '{j.get('name')}' {j.get('link', '')}")
+            if ig:
+                j = graph("GET", ig, fields="username,followers_count", access_token=tok)
+                log(f"instagram OK: @{j.get('username')} ({j.get('followers_count')} followers)")
+            else:
+                log("instagram SKIPPED: IG_USER_ID not set")
+        except Exception as e:
+            ok = False
+            log("facebook/instagram FAILED:", e)
+    else:
+        log("facebook/instagram SKIPPED: FB_PAGE_ID / FB_PAGE_TOKEN not set")
+    cid, sec, ref = ENV("YT_CLIENT_ID"), ENV("YT_CLIENT_SECRET"), ENV("YT_REFRESH_TOKEN")
+    if cid and sec and ref:
+        t = requests.post("https://oauth2.googleapis.com/token", timeout=60, data={
+            "client_id": cid, "client_secret": sec, "refresh_token": ref, "grant_type": "refresh_token"}).json()
+        if "access_token" in t:
+            mask(t["access_token"])
+            info = requests.get("https://oauth2.googleapis.com/tokeninfo", timeout=60,
+                                params={"access_token": t["access_token"]}).json()
+            log(f"youtube OK: refresh token works, scope = {info.get('scope')}")
+        else:
+            ok = False
+            log("youtube FAILED:", t.get("error"), t.get("error_description"))
+    else:
+        log("youtube SKIPPED: YT_* secrets not set")
+    sys.exit(0 if ok else 1)
+
+
 POSTERS = {"instagram": post_instagram, "facebook": post_facebook, "youtube": post_youtube}
 
 
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "--check":
+        return check()
     now = dt.datetime.now(dt.timezone.utc)
     only = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] else None
     os.makedirs("posts/done", exist_ok=True)

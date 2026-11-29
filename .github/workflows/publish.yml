@@ -8,6 +8,10 @@ on:
       id:
         description: "Publish this queue id now (ignores publish_at)"
         required: false
+      check:
+        description: "Only check the keys (read-only, posts nothing)"
+        type: boolean
+        default: false
   push:
     paths: ["posts/queue/**"]
 permissions:
@@ -33,9 +37,14 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python3 tools/publish.py "${{ github.event.inputs.id }}"
+        run: |
+          if [ "${{ github.event.inputs.check }}" = "true" ]; then
+            python3 tools/publish.py --check
+          else
+            python3 tools/publish.py "${{ github.event.inputs.id }}"
+          fi
       - name: Save results
-        if: always()
+        if: always() && github.event.inputs.check != 'true'
         run: |
           git config user.name "Claude"
           git config user.email "noreply@anthropic.com"
