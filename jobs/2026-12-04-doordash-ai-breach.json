@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-04-doordash-ai-breach",
+ "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "script": "DoorDash says hackers used A I to break in. It started emailing users Thursday, the Canadian Press reported. The attackers had access for about five weeks. They took names, emails, phone numbers and addresses. But passwords and payment cards weren't touched, DoorDash said. Here's what that means for you. Watch for phishing texts and emails, DoorDash warns. Which app do you trust with your data? Tell us below.",
+ "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "display": [
+  {"match": "A I", "text": "AI", "em": true},
+  {"match": "five weeks", "text": "5 weeks", "em": true}
+ ],
+ "emphasis": ["phishing", "passwords", "addresses", "trust"],
+ "scenes": [
+  {"type": "video", "src": "https://videos.pexels.com/video-files/5377682/5377682-hd_1920_1080_25fps.mp4", "in": 1.0,
+   "fit": "fill", "focus": 0.62, "zoom": [1.0, 1.1], "credit": "STOCK VIDEO: Pexels"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4", "in": 1.0,
+   "zoom": [1.0, 1.1], "at": "It started emailing", "credit": "STOCK VIDEO: Pexels"},
+  {"type": "card", "card": "stat", "at": "The attackers had", "kicker": "Inside access",
+   "value": 5, "suffix": " weeks", "sub": "Oct 22 – Nov 25, per DoorDash", "source": "SecurityWeek, Canadian Press"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/8926175/8926175-hd_1920_1080_25fps.mp4", "in": 1.0,
+   "fit": "fill", "focus": 0.38, "zoom": [1.0, 1.1], "at": "They took names", "credit": "STOCK VIDEO: Pexels"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/5925291/5925291-hd_1920_1080_24fps.mp4", "in": 1.0,
+   "fit": "fill", "focus": 0.6, "zoom": [1.0, 1.1], "at": "But passwords and", "credit": "STOCK VIDEO: Pexels"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/6963744/6963744-hd_1920_1080_25fps.mp4", "in": 1.0,
+   "fit": "fill", "focus": 0.4, "zoom": [1.0, 1.1], "at": "Here's what that", "credit": "STOCK VIDEO: Pexels"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/10527947/10527947-hd_1920_1080_30fps.mp4", "in": 1.0,
+   "fit": "fill", "focus": 0.72, "zoom": [1.0, 1.1], "at": "Watch for phishing", "credit": "STOCK VIDEO: Pexels"},
+  {"type": "card", "card": "end", "at": "Which app do", "kicker": "Your take",
+   "text": "Which app do you *trust* with your data?", "cta": "Tell us below ↓", "follow": "Follow for daily AI, tech & US news"}
+ ],
+ "titles": [
+  {"style": "hook", "until": "to break in", "kicker": "Tech · DoorDash", "text": "Hackers used *AI* to break into DoorDash"},
+  {"style": "label", "at": "It started emailing", "dur": 2.8, "kicker": "Disclosed · Dec 3", "text": "Users told by *email*"},
+  {"style": "label", "at": "They took names", "dur": 2.8, "kicker": "Exposed", "text": "Names, emails, phones, *addresses*"},
+  {"style": "label", "at": "But passwords and", "dur": 2.8, "kicker": "Not accessed", "text": "*Passwords* and payment cards"},
+  {"style": "label", "at": "Watch for phishing", "dur": 2.8, "kicker": "DoorDash warns", "text": "Watch for *phishing*"}
+ ]
+}
