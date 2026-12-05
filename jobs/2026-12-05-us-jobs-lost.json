@@ -5,16 +5,12 @@
   "voice": "af_bella",
   "speed": 1.05
  },
- "script": "The U S lost six thousand jobs in November. Forecasters expected about ninety thousand new ones. The Labor Department released the numbers Friday. But unemployment fell to four percent. Economists say fewer people are looking for work. Here's what it means for you. Pay rose three percent in a year. September and October were revised down by seventy-eight thousand. Where you work, is hiring up, flat or down? Tell us below.",
+ "script": "America lost six thousand jobs in November. Forecasters expected about ninety thousand new ones. The Labor Department released the numbers Friday. But unemployment fell to four percent. Economists say fewer people are looking for work. Here's what it means for you. Pay rose three percent in a year. September and October were revised down by seventy-eight thousand. Where you work, is hiring up, flat or down? Tell us below.",
  "music": {
   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
   "gain_db": -13
  },
  "display": [
-  {
-   "match": "U S",
-   "text": "US"
-  },
   {
    "match": "six thousand",
    "text": "6,000",
