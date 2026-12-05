@@ -1,0 +1,8 @@
+{"id": "find-2026-12-05-jobs", "find": [
+  {"probe": "https://www.nbcnews.com/video/labor-market-dealt-major-blow-as-u-s-economy-lost-6-000-jobs-in-november-274657861721", "in": 0, "sheet": true},
+  {"probe": "https://www.foxbusiness.com/video/6409274160112", "in": 0, "sheet": true},
+  {"probe": "https://www.foxbusiness.com/video/6409278159112", "in": 0, "sheet": true},
+  {"commons": "Now hiring sign", "kind": "image"},
+  {"commons": "Job fair", "kind": "video"},
+  {"commons": "Bureau of Labor Statistics", "kind": "image"}
+]}
