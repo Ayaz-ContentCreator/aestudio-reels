@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-05-us-jobs-lost",
+ "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "script": "The U S lost six thousand jobs in November. Forecasters expected about ninety thousand new ones. The Labor Department released the numbers Friday. But unemployment fell to four percent. Economists say fewer people are looking for work. Here's what it means for you. Pay rose three percent in a year. September and October were revised down by seventy-eight thousand. Where you work, is hiring up, flat or down? Tell us below.",
+ "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "display": [
+  {"match": "U S", "text": "US"},
+  {"match": "six thousand", "text": "6,000", "em": true},
+  {"match": "ninety thousand", "text": "90,000", "em": true},
+  {"match": "four percent", "text": "4%", "em": true},
+  {"match": "three percent", "text": "3%", "em": true},
+  {"match": "seventy-eight thousand", "text": "78,000", "em": true}
+ ],
+ "emphasis": ["unemployment", "fewer", "Pay", "hiring"],
+ "scenes": [
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/%22Now_Hiring%22_Sign.jpg", "zoom": [1.0, 1.1]},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Help_Wanted_-_Nebraska_%2844113871694%29.jpg", "zoom": [1.0, 1.1], "at": "Forecasters expected about"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg", "zoom": [1.0, 1.1], "fit": "fill", "focus": 0.5, "at": "The Labor Department"},
+  {"type": "card", "card": "stat", "at": "But unemployment fell", "kicker": "Unemployment rate",
+   "value": 4.0, "decimals": 1, "suffix": "%", "sub": "down from 4.5% a year ago", "source": "Bureau of Labor Statistics"},
+  {"type": "video", "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Career_Expo_%28965178%29.webm", "in": 6.0, "zoom": [1.0, 1.1], "fit": "fill", "focus": 0.5, "at": "Economists say fewer"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lee%27s_Supermarket_help_wanted_sign.jpg", "zoom": [1.0, 1.1], "at": "Here's what it"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Post_Office%2C_Now_Hiring_%2850706533883%29.jpg", "zoom": [1.0, 1.1], "fit": "fill", "focus": 0.5, "at": "Pay rose three"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Now_hiring_at_Golden_Corral.jpg", "zoom": [1.0, 1.1], "fit": "fill", "focus": 0.5, "at": "September and October"},
+  {"type": "card", "card": "end", "at": "Where you work", "kicker": "Your take",
+   "text": "Where you work, is *hiring* up, flat or down?", "cta": "Tell us below ↓", "follow": "Follow for daily AI, tech & US news"}
+ ],
+ "titles": [
+  {"style": "hook", "until": "jobs in November", "kicker": "US · Economy", "text": "US lost *6,000 jobs* in November"},
+  {"style": "label", "at": "Forecasters expected about", "dur": 2.8, "kicker": "The forecast", "text": "About *90,000* new jobs"},
+  {"style": "label", "at": "The Labor Department", "dur": 2.8, "kicker": "Source · Dec 4", "text": "*Labor Department* report"},
+  {"style": "label", "at": "Economists say fewer", "dur": 2.8, "kicker": "Why", "text": "*Fewer* people looking for work"},
+  {"style": "label", "at": "Pay rose three", "dur": 2.8, "kicker": "Your pay", "text": "Wages up *3%* in a year"},
+  {"style": "label", "at": "September and October", "dur": 2.8, "kicker": "Revised", "text": "Sept–Oct cut by *78,000* jobs"}
+ ]
+}
