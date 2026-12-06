@@ -60,7 +60,7 @@
    ],
    "fit": "fill",
    "focus": 0.5,
-   "at": "and he told"
+   "at": "it's time to"
   },
   {
    "type": "photo",
@@ -130,8 +130,8 @@
   },
   {
    "style": "label",
-   "at": "and he told",
-   "dur": 2.8,
+   "at": "it's time to",
+   "dur": 2.0,
    "kicker": "To the NYT",
    "text": "“Time to pass the *torch*”"
   },
