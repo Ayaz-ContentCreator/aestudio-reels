@@ -5,7 +5,7 @@
   "voice": "af_bella",
   "speed": 1.05
  },
- "script": "Chuck Schumer is retiring after nearly fifty years. He's seventy-six, and he told The New York Times it's time to pass the torch. He won't run in twenty twenty-eight. But he'll keep leading Senate Democrats until his term ends in January twenty twenty-nine. Here's what it means for you. New York gets a rare open Senate seat. And the race to lead Senate Democrats begins. Who should take his seat? Tell us below.",
+ "script": "Chuck Schumer is retiring after nearly fifty years. He's seventy-six, and he told The New York Times it's time to pass the torch. He won't run in twenty twenty-eight. But he'll keep leading Senate Democrats until his term ends. Here's what it means for you. New York gets a rare open Senate seat. And the race to lead Senate Democrats begins. Who should take his seat? Drop a name. Tell us below.",
  "music": {
   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
   "gain_db": -13
@@ -24,11 +24,6 @@
   {
    "match": "twenty twenty-eight",
    "text": "2028",
-   "em": true
-  },
-  {
-   "match": "twenty twenty-nine",
-   "text": "2029",
    "em": true
   }
  ],
@@ -151,7 +146,7 @@
    "style": "label",
    "at": "But he'll keep",
    "dur": 2.8,
-   "kicker": "Until Jan 2029",
+   "kicker": "Until then",
    "text": "Still leads *Senate Democrats*"
   },
   {
