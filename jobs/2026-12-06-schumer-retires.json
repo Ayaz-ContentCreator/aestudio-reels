@@ -1,31 +1,172 @@
 {
  "id": "2026-12-06-schumer-retires",
- "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
- "script": "Chuck Schumer is retiring after nearly fifty years. He's seventy-six, and he told The New York Times it's time to pass the torch. He won't run in twenty twenty-eight. But he'll keep leading Senate Democrats until then. Here's what it means for you. New York gets a rare open Senate seat. And the race to lead Senate Democrats begins. Who should take his seat? Tell us below.",
- "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "Chuck Schumer is retiring after nearly fifty years. He's seventy-six, and he told The New York Times it's time to pass the torch. He won't run in twenty twenty-eight. But he'll keep leading Senate Democrats until his term ends in January twenty twenty-nine. Here's what it means for you. New York gets a rare open Senate seat. And the race to lead Senate Democrats begins. Who should take his seat? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
  "display": [
-  {"match": "fifty", "text": "50", "em": true},
-  {"match": "seventy-six", "text": "76", "em": true},
-  {"match": "twenty twenty-eight", "text": "2028", "em": true}
+  {
+   "match": "fifty",
+   "text": "50",
+   "em": true
+  },
+  {
+   "match": "seventy-six",
+   "text": "76",
+   "em": true
+  },
+  {
+   "match": "twenty twenty-eight",
+   "text": "2028",
+   "em": true
+  },
+  {
+   "match": "twenty twenty-nine",
+   "text": "2029",
+   "em": true
+  }
  ],
- "emphasis": ["retiring", "torch", "open", "race"],
+ "emphasis": [
+  "retiring",
+  "torch",
+  "open",
+  "race"
+ ],
  "scenes": [
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chuck_Schumer_official_photo_%28cropped%29.jpg", "zoom": [1.0, 1.1]},
-  {"type": "card", "card": "stat", "at": "He's seventy-six", "kicker": "Chuck Schumer", "value": 76, "sub": "years old · first elected in 1974", "source": "ABC7 New York, Fox News"},
-  {"type": "video", "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Senate_Minority_Leader_Chuck_Schumer_cautions_against_rise_in_unchecked_AI.webm", "in": 22, "zoom": [1.0, 1.1], "fit": "fill", "focus": 0.5, "at": "and he told"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Senate_Democratic_Leader_Chuck_Schumer_%2850519807298%29.jpg", "zoom": [1.0, 1.1], "at": "He won't run"},
-  {"type": "video", "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Senate_Minority_Leader_Chuck_Schumer_on_State_of_U.S._Economy.webm", "in": 24, "zoom": [1.0, 1.1], "fit": "fill", "focus": 0.5, "at": "But he'll keep"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Hakeem_Jeffries_and_Chuck_Schumer_press_conference.jpg", "zoom": [1.0, 1.1], "at": "Here's what it"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/One_World_Trade_Center_2024_128.jpg", "zoom": [1.0, 1.1], "at": "New York gets"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ossoff_at_press_conference_with_Schumer_and_Warnock.jpg", "zoom": [1.0, 1.1], "at": "And the race"},
-  {"type": "card", "card": "end", "at": "Who should take", "kicker": "Your take", "text": "Who should take his *seat?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI, tech & US news"}
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chuck_Schumer_official_photo_%28cropped%29.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "He's seventy-six",
+   "kicker": "Chuck Schumer",
+   "value": 76,
+   "sub": "years old · first elected in 1974",
+   "source": "ABC7 New York, Fox News"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/JDCA_2024_Leadership_Summit_-_Chuck_Schumer_%2853815533488%29.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "fill",
+   "focus": 0.5,
+   "at": "and he told"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/JDCA_2024_Leadership_Summit_-_Chuck_Schumer_%2853814365482%29.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "fill",
+   "focus": 0.5,
+   "at": "He won't run"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Ambassador_Nicholas_Burns_and_Majority_Leader_Chuck_Schumer_meeting_in_DC.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "But he'll keep"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Hakeem_Jeffries_and_Chuck_Schumer_press_conference.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Here's what it"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/One_World_Trade_Center_2024_128.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "New York gets"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Senate_Wing_of_the_U.S._Capitol_%2851845062495%29.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "fit": "fill",
+   "focus": 0.5,
+   "at": "And the race"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Who should take",
+   "kicker": "Your take",
+   "text": "Who should take his *seat?*",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI, tech & US news"
+  }
  ],
  "titles": [
-  {"style": "hook", "until": "nearly fifty years", "kicker": "US · Politics", "text": "Schumer retiring after *nearly 50 years*"},
-  {"style": "label", "at": "and he told", "dur": 2.8, "kicker": "To the NYT", "text": "“Time to pass the *torch*”"},
-  {"style": "label", "at": "He won't run", "dur": 2.4, "kicker": "His plan", "text": "No re-election bid in *2028*"},
-  {"style": "label", "at": "But he'll keep", "dur": 2.8, "kicker": "Until then", "text": "Still leads *Senate Democrats*"},
-  {"style": "label", "at": "New York gets", "dur": 2.8, "kicker": "New York", "text": "A rare *open Senate seat*"},
-  {"style": "label", "at": "And the race", "dur": 2.8, "kicker": "What's next", "text": "Race to lead *Senate Democrats*"}
+  {
+   "style": "hook",
+   "until": "nearly fifty years",
+   "kicker": "US · Politics",
+   "text": "Schumer retiring after *nearly 50 years*"
+  },
+  {
+   "style": "label",
+   "at": "and he told",
+   "dur": 2.8,
+   "kicker": "To the NYT",
+   "text": "“Time to pass the *torch*”"
+  },
+  {
+   "style": "label",
+   "at": "He won't run",
+   "dur": 2.4,
+   "kicker": "His plan",
+   "text": "No re-election bid in *2028*"
+  },
+  {
+   "style": "label",
+   "at": "But he'll keep",
+   "dur": 2.8,
+   "kicker": "Until Jan 2029",
+   "text": "Still leads *Senate Democrats*"
+  },
+  {
+   "style": "label",
+   "at": "New York gets",
+   "dur": 2.8,
+   "kicker": "New York",
+   "text": "A rare *open Senate seat*"
+  },
+  {
+   "style": "label",
+   "at": "And the race",
+   "dur": 2.8,
+   "kicker": "What's next",
+   "text": "Race to lead *Senate Democrats*"
+  }
  ]
 }
