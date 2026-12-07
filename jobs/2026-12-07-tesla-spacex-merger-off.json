@@ -43,9 +43,7 @@
   },
   {
    "type": "photo",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Nasdaq_MarketSite_%2851494550508%29.jpg",
-   "fit": "fill",
-   "focus": 0.5,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elon_Musk_Colorado_2022_%28cropped2%29.jpg",
    "zoom": [
     1.0,
     1.1
@@ -127,7 +125,7 @@
    "style": "hook",
    "until": "talks collapsed",
    "kicker": "Tech · Tesla",
-   "text": "Tesla fell *9%* as SpaceX merger collapsed"
+   "text": "Tesla fell *9%:* SpaceX merger off"
   },
   {
    "style": "label",
