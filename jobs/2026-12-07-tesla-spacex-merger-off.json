@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-07-tesla-spacex-merger-off",
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "Tesla fell nine percent after SpaceX merger talks collapsed. That was before Monday's opening bell, Reuters reported. The two companies couldn't agree on terms, including valuation. It would've been the largest deal ever. Together, they were worth about three point four trillion dollars. Here's what it means for you. Merger hopes had lifted Tesla stock nearly ten percent in two months. But Elon Musk's car and rocket companies stay separate for now. Which would you pick, Tesla or SpaceX? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "nine percent",
+   "text": "9%",
+   "em": true
+  },
+  {
+   "match": "three point four trillion dollars",
+   "text": "$3.4 trillion",
+   "em": true
+  },
+  {
+   "match": "ten percent",
+   "text": "10%",
+   "em": true
+  }
+ ],
+ "emphasis": [
+  "valuation",
+  "largest",
+  "separate"
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Elon_Musk_in_2023_%28cropped%29.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nasdaq_Tower_May_2026.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "That was before"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gigafactory_Texas_Building_1_June_2022.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "The two companies"
+  },
+  {
+   "type": "video",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Falcon_9_-_Starlink_6-110_Launch_%28998195%29.webm",
+   "in": 4,
+   "fit": "fill",
+   "focus": 0.5,
+   "at": "It would've been"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "Together, they were",
+   "kicker": "Combined value",
+   "value": 3.4,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "T",
+   "sub": "Tesla $1.62T + SpaceX $1.79T",
+   "source": "Reuters"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Entrance_to_SpaceX_headquarters.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Here's what it"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Latest_Tesla_Optimus_Humanoid_Robot.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Merger hopes had"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Falcon_Heavy_side_boosters_landing_at_KSC_04.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "But Elon Musk's"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Which would you",
+   "kicker": "Your take",
+   "text": "Which would you pick: *Tesla* or SpaceX?",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI, tech & US news"
+  }
+ ],
+ "titles": [
+  {
+   "style": "hook",
+   "until": "talks collapsed",
+   "kicker": "Tech · Tesla",
+   "text": "Tesla fell *9%* as SpaceX merger collapsed"
+  },
+  {
+   "style": "label",
+   "at": "That was before",
+   "dur": 2.8,
+   "kicker": "Monday",
+   "text": "Drop came *before the open*"
+  },
+  {
+   "style": "label",
+   "at": "The two companies",
+   "dur": 2.8,
+   "kicker": "Why",
+   "text": "No deal on *valuation*"
+  },
+  {
+   "style": "label",
+   "at": "It would've been",
+   "dur": 2.0,
+   "kicker": "The size",
+   "text": "Would've been *largest ever*"
+  },
+  {
+   "style": "label",
+   "at": "Merger hopes had",
+   "dur": 2.8,
+   "kicker": "Tesla stock",
+   "text": "Up nearly *10%* in 2 months"
+  },
+  {
+   "style": "label",
+   "at": "But Elon Musk's",
+   "dur": 2.8,
+   "kicker": "For now",
+   "text": "Tesla, SpaceX *stay separate*"
+  }
+ ]
+}
