@@ -1,0 +1,49 @@
+{
+ "id": "find-2026-12-08-cereal3",
+ "find": [
+  {
+   "probe": "https://videos.pexels.com/video-files/9011515/9011515-uhd_2560_1440_30fps.mp4",
+   "sheet": true
+  },
+  {
+   "probe": "https://videos.pexels.com/video-files/9011537/9011537-uhd_2560_1440_30fps.mp4",
+   "sheet": true
+  },
+  {
+   "probe": "https://videos.pexels.com/video-files/4974660/4974660-hd_1920_1080_30fps.mp4",
+   "sheet": true
+  },
+  {
+   "probe": "https://videos.pexels.com/video-files/8669232/8669232-uhd_2732_1440_25fps.mp4",
+   "sheet": true
+  },
+  {
+   "probe": "https://videos.pexels.com/video-files/29376327/12655225_2556_1440_30fps.mp4",
+   "sheet": true
+  },
+  {
+   "probe": "https://videos.pexels.com/video-files/4334323/4334323-hd_1080_1920_30fps.mp4",
+   "sheet": true
+  },
+  {
+   "probe": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cereal_Sobeys_Edmonton_2019.jpg",
+   "sheet": true
+  },
+  {
+   "probe": "https://upload.wikimedia.org/wikipedia/commons/4/41/Vol_de_cereales_Cap%27n_Crunch.jpg",
+   "sheet": true
+  },
+  {
+   "probe": "https://upload.wikimedia.org/wikipedia/commons/4/47/FDA_Sign_%26_Bldg_21_at_Entrance_%285205198800%29.jpg",
+   "sheet": true
+  },
+  {
+   "probe": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Aldi_grocery_store.jpg",
+   "sheet": true
+  },
+  {
+   "probe": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Walmart_Supercenter_-_Stuart%2C_FL.jpg",
+   "sheet": true
+  }
+ ]
+}
