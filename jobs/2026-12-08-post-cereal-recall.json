@@ -5,7 +5,7 @@
   "voice": "af_bella",
   "speed": 1.05
  },
- "script": "Twenty-two berry cereals are recalled over a choking risk. Walmart, Aldi and Amazon store brands are on the F D A list. Cereal maker Post says a cutting error left hard clumps. It's had three choking complaints, and two over dental damage. Here's how to check yours. On listed boxes, look for P C or P D in the date. If it's there, don't eat it. Return it for a full refund. What cereal's in your kitchen? Tell us below.",
+ "script": "Twenty-two berry cereals are recalled over a choking risk. Walmart, Aldi and Amazon store brands are on the F D A list. Cereal maker Post says a cutting error left hard clumps. It's had three choking complaints, and two over dental damage. Here's how to check yours. On listed cereals, look for P C or P D in the date. If it's there, don't eat it. Return it for a full refund. What cereal's in your kitchen? Tell us below.",
  "music": {
   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
   "gain_db": -13
@@ -87,20 +87,29 @@
   },
   {
    "type": "photo",
-   "src": "https://www.postconsumerbrands.com/wp-content/uploads/2026/12/pcb-recall-20261204-46196-front.avif",
+   "src": "https://www.postconsumerbrands.com/wp-content/uploads/2026/12/pcb-recall-20261204-20757-front.avif",
    "ytdlp": false,
    "credit": "Post Consumer Brands recall notice",
    "fit": "band",
-   "at": "On listed boxes"
+   "at": "On listed cereals"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/8669232/8669232-uhd_2732_1440_25fps.mp4",
+   "in": 13.5,
+   "fit": "fill",
+   "focus": 0.35,
+   "credit": "Illustration: Ron Lach / Pexels",
+   "at": "If it's there"
   },
   {
    "type": "photo",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Walmart_Supercenter_-_Stuart%2C_FL.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Walmart_Supercenter_off_Norman_Drive_-_Valdosta%2C_GA.jpg",
    "zoom": [
     1.0,
     1.1
    ],
-   "at": "If it's there"
+   "at": "Return it"
   },
   {
    "type": "card",
@@ -121,13 +130,6 @@
   },
   {
    "style": "label",
-   "at": "Walmart, Aldi",
-   "dur": 2.8,
-   "kicker": "On the list",
-   "text": "Great Value, Millville, *Amazon Grocery*"
-  },
-  {
-   "style": "label",
    "at": "Cereal maker Post",
    "dur": 2.8,
    "kicker": "The cause",
@@ -135,7 +137,7 @@
   },
   {
    "style": "label",
-   "at": "On listed boxes",
+   "at": "On listed cereals",
    "dur": 2.8,
    "kicker": "Check the date",
    "text": "Look for *PC* or *PD*"
@@ -143,9 +145,418 @@
   {
    "style": "label",
    "at": "If it's there",
-   "dur": 2.8,
+   "dur": 1.4,
    "kicker": "What to do",
-   "text": "Don't eat it. *Full refund*"
+   "text": "*Don't eat* it"
+  },
+  {
+   "style": "label",
+   "at": "Return it",
+   "dur": 1.8,
+   "kicker": "Your money",
+   "text": "Get a *full refund*"
+  }
+ ],
+ "words": [
+  {
+   "text": "Twenty-two",
+   "start": 0.05,
+   "end": 0.505
+  },
+  {
+   "text": "berry",
+   "start": 0.525,
+   "end": 0.798
+  },
+  {
+   "text": "cereals",
+   "start": 0.818,
+   "end": 1.182
+  },
+  {
+   "text": "are",
+   "start": 1.202,
+   "end": 1.383
+  },
+  {
+   "text": "recalled",
+   "start": 1.403,
+   "end": 1.813
+  },
+  {
+   "text": "over",
+   "start": 1.833,
+   "end": 2.06
+  },
+  {
+   "text": "a",
+   "start": 2.08,
+   "end": 2.17
+  },
+  {
+   "text": "choking",
+   "start": 2.19,
+   "end": 2.554
+  },
+  {
+   "text": "risk.",
+   "start": 2.574,
+   "end": 2.801
+  },
+  {
+   "text": "Walmart,",
+   "start": 3.316,
+   "end": 3.801
+  },
+  {
+   "text": "Aldi",
+   "start": 3.821,
+   "end": 4.063
+  },
+  {
+   "text": "and",
+   "start": 4.083,
+   "end": 4.277
+  },
+  {
+   "text": "Amazon",
+   "start": 4.297,
+   "end": 4.636
+  },
+  {
+   "text": "store",
+   "start": 4.656,
+   "end": 4.947
+  },
+  {
+   "text": "brands",
+   "start": 4.967,
+   "end": 5.307
+  },
+  {
+   "text": "are",
+   "start": 5.327,
+   "end": 5.52
+  },
+  {
+   "text": "on",
+   "start": 5.54,
+   "end": 5.686
+  },
+  {
+   "text": "the",
+   "start": 5.706,
+   "end": 5.899
+  },
+  {
+   "text": "F",
+   "start": 5.919,
+   "end": 6.074
+  },
+  {
+   "text": "D",
+   "start": 6.094,
+   "end": 6.249
+  },
+  {
+   "text": "A",
+   "start": 6.269,
+   "end": 6.424
+  },
+  {
+   "text": "list.",
+   "start": 6.444,
+   "end": 6.686
+  },
+  {
+   "text": "Cereal",
+   "start": 7.183,
+   "end": 7.522
+  },
+  {
+   "text": "maker",
+   "start": 7.542,
+   "end": 7.832
+  },
+  {
+   "text": "Post",
+   "start": 7.852,
+   "end": 8.094
+  },
+  {
+   "text": "says",
+   "start": 8.114,
+   "end": 8.356
+  },
+  {
+   "text": "a",
+   "start": 8.376,
+   "end": 8.473
+  },
+  {
+   "text": "cutting",
+   "start": 8.493,
+   "end": 8.881
+  },
+  {
+   "text": "error",
+   "start": 8.901,
+   "end": 9.191
+  },
+  {
+   "text": "left",
+   "start": 9.211,
+   "end": 9.453
+  },
+  {
+   "text": "hard",
+   "start": 9.473,
+   "end": 9.715
+  },
+  {
+   "text": "clumps.",
+   "start": 9.735,
+   "end": 10.074
+  },
+  {
+   "text": "It's",
+   "start": 10.53,
+   "end": 10.694
+  },
+  {
+   "text": "had",
+   "start": 10.714,
+   "end": 10.877
+  },
+  {
+   "text": "three",
+   "start": 10.897,
+   "end": 11.144
+  },
+  {
+   "text": "choking",
+   "start": 11.164,
+   "end": 11.494
+  },
+  {
+   "text": "complaints,",
+   "start": 11.514,
+   "end": 12.053
+  },
+  {
+   "text": "and",
+   "start": 12.073,
+   "end": 12.237
+  },
+  {
+   "text": "two",
+   "start": 12.257,
+   "end": 12.42
+  },
+  {
+   "text": "over",
+   "start": 12.44,
+   "end": 12.645
+  },
+  {
+   "text": "dental",
+   "start": 12.665,
+   "end": 12.954
+  },
+  {
+   "text": "damage.",
+   "start": 12.974,
+   "end": 13.262
+  },
+  {
+   "text": "Here's",
+   "start": 13.763,
+   "end": 14.003
+  },
+  {
+   "text": "how",
+   "start": 14.023,
+   "end": 14.182
+  },
+  {
+   "text": "to",
+   "start": 14.202,
+   "end": 14.32
+  },
+  {
+   "text": "check",
+   "start": 14.34,
+   "end": 14.58
+  },
+  {
+   "text": "yours.",
+   "start": 14.6,
+   "end": 14.84
+  },
+  {
+   "text": "On",
+   "start": 15.255,
+   "end": 15.4
+  },
+  {
+   "text": "listed",
+   "start": 15.42,
+   "end": 15.759
+  },
+  {
+   "text": "cereals,",
+   "start": 15.779,
+   "end": 16.263
+  },
+  {
+   "text": "look",
+   "start": 16.283,
+   "end": 16.525
+  },
+  {
+   "text": "for",
+   "start": 16.545,
+   "end": 16.739
+  },
+  {
+   "text": "P",
+   "start": 16.759,
+   "end": 16.913
+  },
+  {
+   "text": "C",
+   "start": 16.933,
+   "end": 17.088
+  },
+  {
+   "text": "or",
+   "start": 17.108,
+   "end": 17.253
+  },
+  {
+   "text": "P",
+   "start": 17.273,
+   "end": 17.428
+  },
+  {
+   "text": "D",
+   "start": 17.448,
+   "end": 17.602
+  },
+  {
+   "text": "in",
+   "start": 17.622,
+   "end": 17.767
+  },
+  {
+   "text": "the",
+   "start": 17.787,
+   "end": 17.981
+  },
+  {
+   "text": "date.",
+   "start": 18.001,
+   "end": 18.243
+  },
+  {
+   "text": "If",
+   "start": 18.597,
+   "end": 18.705
+  },
+  {
+   "text": "it's",
+   "start": 18.725,
+   "end": 18.87
+  },
+  {
+   "text": "there,",
+   "start": 18.89,
+   "end": 19.186
+  },
+  {
+   "text": "don't",
+   "start": 19.206,
+   "end": 19.389
+  },
+  {
+   "text": "eat",
+   "start": 19.409,
+   "end": 19.554
+  },
+  {
+   "text": "it.",
+   "start": 19.574,
+   "end": 19.682
+  },
+  {
+   "text": "Return",
+   "start": 20.094,
+   "end": 20.441
+  },
+  {
+   "text": "it",
+   "start": 20.461,
+   "end": 20.61
+  },
+  {
+   "text": "for",
+   "start": 20.63,
+   "end": 20.828
+  },
+  {
+   "text": "a",
+   "start": 20.848,
+   "end": 20.947
+  },
+  {
+   "text": "full",
+   "start": 20.967,
+   "end": 21.215
+  },
+  {
+   "text": "refund.",
+   "start": 21.235,
+   "end": 21.582
+  },
+  {
+   "text": "What",
+   "start": 22.099,
+   "end": 22.315
+  },
+  {
+   "text": "cereal's",
+   "start": 22.335,
+   "end": 22.681
+  },
+  {
+   "text": "in",
+   "start": 22.701,
+   "end": 22.829
+  },
+  {
+   "text": "your",
+   "start": 22.849,
+   "end": 23.064
+  },
+  {
+   "text": "kitchen?",
+   "start": 23.084,
+   "end": 23.43
+  },
+  {
+   "text": "Tell",
+   "start": 23.709,
+   "end": 23.89
+  },
+  {
+   "text": "us",
+   "start": 23.91,
+   "end": 24.017
+  },
+  {
+   "text": "below.",
+   "start": 24.037,
+   "end": 24.256
   }
  ]
 }
