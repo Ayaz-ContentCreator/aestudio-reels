@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-08-post-cereal-recall",
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "Twenty-two berry cereals are recalled over a choking risk. Walmart, Aldi and Amazon store brands are on the F D A list. Cereal maker Post says a cutting error left hard clumps. It's had three choking complaints, and two over dental damage. Here's how to check yours. On listed boxes, look for P C or P D in the date. If it's there, don't eat it. Return it for a full refund. What cereal's in your kitchen? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "Twenty-two",
+   "text": "22",
+   "em": true
+  },
+  {
+   "match": "F D A",
+   "text": "FDA"
+  },
+  {
+   "match": "P C",
+   "text": "PC",
+   "em": true
+  },
+  {
+   "match": "P D",
+   "text": "PD",
+   "em": true
+  }
+ ],
+ "emphasis": [
+  "Walmart",
+  "clumps",
+  "refund"
+ ],
+ "scenes": [
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/9011515/9011515-uhd_2560_1440_30fps.mp4",
+   "in": 5,
+   "fit": "fill",
+   "focus": 0.5,
+   "credit": "Illustration: Kindel Media / Pexels"
+  },
+  {
+   "type": "photo",
+   "src": "https://www.postconsumerbrands.com/wp-content/uploads/2026/12/pcb-recall-20261204-48868-front.avif",
+   "ytdlp": false,
+   "credit": "Post Consumer Brands recall notice",
+   "fit": "band",
+   "at": "Walmart, Aldi"
+  },
+  {
+   "type": "photo",
+   "src": "https://www.postconsumerbrands.com/wp-content/uploads/2026/12/pcb-recall-20261204-46923-front.avif",
+   "ytdlp": false,
+   "credit": "Post Consumer Brands recall notice",
+   "fit": "band",
+   "at": "store brands are"
+  },
+  {
+   "type": "photo",
+   "src": "https://www.postconsumerbrands.com/wp-content/uploads/2026/12/pcb-recall-20261204-92478-front.avif",
+   "ytdlp": false,
+   "credit": "Post Consumer Brands recall notice",
+   "fit": "band",
+   "at": "Cereal maker Post"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "It's had three",
+   "kicker": "Reported to Post",
+   "value": 3,
+   "sub": "choking complaints, plus 2 over dental damage",
+   "source": "FDA notice"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/4334323/4334323-hd_1080_1920_30fps.mp4",
+   "in": 0,
+   "credit": "Illustration: Peggy Anke / Pexels",
+   "at": "Here's how to"
+  },
+  {
+   "type": "photo",
+   "src": "https://www.postconsumerbrands.com/wp-content/uploads/2026/12/pcb-recall-20261204-46196-front.avif",
+   "ytdlp": false,
+   "credit": "Post Consumer Brands recall notice",
+   "fit": "band",
+   "at": "On listed boxes"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Walmart_Supercenter_-_Stuart%2C_FL.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "If it's there"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "What cereal's in",
+   "kicker": "Your take",
+   "text": "What *cereal* is in your kitchen?",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI, tech & US news"
+  }
+ ],
+ "titles": [
+  {
+   "style": "hook",
+   "until": "choking risk",
+   "kicker": "US · Recall",
+   "text": "*22 cereals* recalled over choking risk"
+  },
+  {
+   "style": "label",
+   "at": "Walmart, Aldi",
+   "dur": 2.8,
+   "kicker": "On the list",
+   "text": "Great Value, Millville, *Amazon Grocery*"
+  },
+  {
+   "style": "label",
+   "at": "Cereal maker Post",
+   "dur": 2.8,
+   "kicker": "The cause",
+   "text": "Hard *clumps* in the cereal"
+  },
+  {
+   "style": "label",
+   "at": "On listed boxes",
+   "dur": 2.8,
+   "kicker": "Check the date",
+   "text": "Look for *PC* or *PD*"
+  },
+  {
+   "style": "label",
+   "at": "If it's there",
+   "dur": 2.8,
+   "kicker": "What to do",
+   "text": "Don't eat it. *Full refund*"
+  }
+ ]
+}
