@@ -1,0 +1,16 @@
+{"id": "find-2026-12-08-cereal", "find": [
+  {"probe": "https://www.wcvb.com/article/post-cereal-brands-recalled-nationwide-choking-hazard/74632487", "in": 0, "sheet": true},
+  {"probe": "https://www.wsoctv.com/news/local/post-recalls-more-than-20-cereals-nationwide-over-choking-risk/RLEOH32LRZGMXB6QMPLTZ5LL7U/", "in": 0, "sheet": true},
+  {"probe": "https://www.fox10phoenix.com/news/choking-risk-forces-recall-cereals-sold-walmart-amazon-aldi-more", "in": 0, "sheet": true},
+  {"commons": "Malt-O-Meal cereal", "kind": "image"},
+  {"commons": "Post Consumer Brands", "kind": "image"},
+  {"commons": "crunch berries cereal", "kind": "image"},
+  {"commons": "breakfast cereal aisle supermarket", "kind": "image"},
+  {"commons": "cereal aisle Walmart", "kind": "image"},
+  {"commons": "breakfast cereal bowl milk", "kind": "video"},
+  {"commons": "colorful breakfast cereal", "kind": "image"},
+  {"commons": "Walmart Supercenter exterior", "kind": "image"},
+  {"commons": "Aldi store United States", "kind": "image"},
+  {"commons": "Food and Drug Administration headquarters White Oak", "kind": "image"},
+  {"commons": "Great Value cereal", "kind": "image"}
+]}
