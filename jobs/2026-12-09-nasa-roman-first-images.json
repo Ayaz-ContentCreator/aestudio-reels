@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-09-nasa-roman-first-images",
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "NASA's Roman telescope sent one image with over ten billion pixels. NASA unveiled its first seven images Monday. Roman's mirror is the same size as Hubble's. But it sees a far wider patch of sky. Its galaxy-core mosaic holds about three hundred million stars. Here's why that matters. Full science starts by January. So it will hunt dark energy and thousands of planets. Which would you explore first: Orion or the galaxy's core? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "ten billion",
+   "text": "10 billion",
+   "em": true
+  },
+  {
+   "match": "three hundred million",
+   "text": "300 million",
+   "em": true
+  }
+ ],
+ "emphasis": [
+  "Hubble's",
+  "wider",
+  "dark",
+  "planets"
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "https://www.nasa.gov/wp-content/uploads/2026/12/orion-crop.jpg",
+   "credit": "NASA",
+   "fit": "fill",
+   "focus": 0.58,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "https://www.nasa.gov/wp-content/uploads/2026/12/carina-crop.jpg",
+   "credit": "NASA",
+   "fit": "fill",
+   "focus": 0.4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "NASA unveiled its"
+  },
+  {
+   "type": "video",
+   "src": "https://images-assets.nasa.gov/video/KSC-20260731-MH-FMX01-0001-Roman_Space_Telescope_PHSF_Broll-M26246/KSC-20260731-MH-FMX01-0001-Roman_Space_Telescope_PHSF_Broll-M26246~large.mp4",
+   "in": 64,
+   "credit": "NASA",
+   "fit": "fill",
+   "focus": 0.5,
+   "at": "Roman's mirror is"
+  },
+  {
+   "type": "photo",
+   "src": "https://www.nasa.gov/wp-content/uploads/2026/12/fornax-a-crop.jpg",
+   "credit": "NASA",
+   "fit": "fill",
+   "focus": 0.62,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "But it sees"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "Its galaxy-core mosaic",
+   "kicker": "Milky Way core",
+   "value": 300,
+   "suffix": "M",
+   "sub": "stars in one Roman mosaic",
+   "source": "NASA",
+   "bg": {
+    "type": "photo",
+    "src": "https://www.nasa.gov/wp-content/uploads/2026/12/galactic-center-crop.jpg",
+    "credit": "NASA"
+   }
+  },
+  {
+   "type": "photo",
+   "src": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
+   "credit": "NASA",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Here's why that"
+  },
+  {
+   "type": "video",
+   "src": "https://images-assets.nasa.gov/video/KSC-20260830-MH-SPX01-0001-Roman_Space_Telescope_Launch_ISO_Drone-4K-M26246/KSC-20260830-MH-SPX01-0001-Roman_Space_Telescope_Launch_ISO_Drone-4K-M26246~large.mp4",
+   "in": 1,
+   "credit": "NASA",
+   "fit": "fill",
+   "focus": 0.5,
+   "at": "Full science starts"
+  },
+  {
+   "type": "photo",
+   "src": "https://www.nasa.gov/wp-content/uploads/2026/12/abell3128-crop.jpg",
+   "credit": "NASA",
+   "fit": "fill",
+   "focus": 0.45,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "So it will"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Which would you",
+   "kicker": "Your take",
+   "text": "Orion or the galaxy's *core?*",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI, tech & US news"
+  }
+ ],
+ "titles": [
+  {
+   "style": "hook",
+   "until": "billion pixels",
+   "kicker": "Space · NASA",
+   "text": "*10 billion pixels* in one image"
+  },
+  {
+   "style": "label",
+   "at": "NASA unveiled its",
+   "dur": 2.6,
+   "kicker": "Monday",
+   "text": "*7 first images* unveiled"
+  },
+  {
+   "style": "label",
+   "at": "Roman's mirror is",
+   "dur": 2.6,
+   "kicker": "The mirror",
+   "text": "Same size as *Hubble's*"
+  },
+  {
+   "style": "label",
+   "at": "But it sees",
+   "dur": 2.4,
+   "kicker": "The view",
+   "text": "A far *wider* patch of sky"
+  },
+  {
+   "style": "label",
+   "at": "Full science starts",
+   "dur": 2.4,
+   "kicker": "Next",
+   "text": "Full science by *January*"
+  },
+  {
+   "style": "label",
+   "at": "So it will",
+   "dur": 2.8,
+   "kicker": "The mission",
+   "text": "Dark energy + *planets*"
+  }
+ ]
+}
