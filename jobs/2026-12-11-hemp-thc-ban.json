@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-11-hemp-thc-ban",
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "Most hemp T H C gummies and drinks are now banned. The federal limit took effect Friday, A P reports. Each container can hold just point four milligrams of T H C. So a five milligram gummy is nearly thirteen times over. Licensed marijuana dispensaries aren't affected. But industry groups say two hundred thousand jobs are at risk. Ban or regulate: which would you pick? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "hemp T H C",
+   "text": "hemp THC"
+  },
+  {
+   "match": "A P reports",
+   "text": "AP reports."
+  },
+  {
+   "match": "point four milligrams",
+   "text": "0.4 mg",
+   "em": true
+  },
+  {
+   "match": "of T H C",
+   "text": "of THC."
+  },
+  {
+   "match": "five milligram",
+   "text": "5 mg",
+   "em": true
+  },
+  {
+   "match": "thirteen times",
+   "text": "13 times",
+   "em": true
+  },
+  {
+   "match": "two hundred thousand",
+   "text": "200,000",
+   "em": true
+  }
+ ],
+ "emphasis": [
+  "banned",
+  "Friday",
+  "dispensaries",
+  "jobs"
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Delta_8_THC_Gummies.jpg",
+   "credit": "Elsa Olofsson / CBD Oracle (CC BY 2.0)",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "video",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Time_Lapse_of_Capitol_Rotunda_Preparations_for_Capitol_Dome_Project.webm",
+   "in": 2,
+   "fit": "fill",
+   "focus": 0.5,
+   "at": "The federal limit"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "Each container can",
+   "kicker": "The new cap",
+   "value": 0.4,
+   "decimals": 1,
+   "suffix": " mg",
+   "sub": "THC allowed per container",
+   "source": "Federal law via Newsweek"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cannabis_gummies_with_cannabis_leaf_on_stone_surface.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "So a five"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/HempPlants_%28cropped%29.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Licensed marijuana dispensaries"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Hemp-field-1080x720.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "But industry groups"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Ban or regulate",
+   "kicker": "Your take",
+   "text": "Ban or *regulate?*",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI, tech & US news"
+  }
+ ],
+ "titles": [
+  {
+   "style": "hook",
+   "until": "now banned",
+   "kicker": "US · Hemp ban",
+   "text": "Most hemp THC gummies *now banned*"
+  },
+  {
+   "style": "label",
+   "at": "The federal limit",
+   "dur": 2.8,
+   "kicker": "Since Friday",
+   "text": "*Federal* THC cap in force"
+  },
+  {
+   "style": "label",
+   "at": "So a five",
+   "dur": 2.8,
+   "kicker": "One 5 mg gummy",
+   "text": "Nearly *13x* the cap"
+  },
+  {
+   "style": "label",
+   "at": "Licensed marijuana dispensaries",
+   "dur": 2.4,
+   "kicker": "Not affected",
+   "text": "Licensed *dispensaries*"
+  },
+  {
+   "style": "label",
+   "at": "But industry groups",
+   "dur": 2.8,
+   "kicker": "Industry says",
+   "text": "*200,000* jobs at risk"
+  }
+ ]
+}
