@@ -53,8 +53,7 @@
  "scenes": [
   {
    "type": "photo",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Delta_8_THC_Gummies.jpg",
-   "credit": "Elsa Olofsson / CBD Oracle (CC BY 2.0)",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cannabis_gummies_with_cannabis_leaf_on_stone_surface.jpg",
    "fit": "fill",
    "focus": 0.5,
    "zoom": [
@@ -63,11 +62,13 @@
    ]
   },
   {
-   "type": "video",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Time_Lapse_of_Capitol_Rotunda_Preparations_for_Capitol_Dome_Project.webm",
-   "in": 2,
-   "fit": "fill",
-   "focus": 0.5,
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Delta-8_THC_Vape_Pen.jpg",
+   "credit": "Elsa Olofsson / CBD Oracle (CC BY 2.0)",
+   "zoom": [
+    1.0,
+    1.1
+   ],
    "at": "The federal limit"
   },
   {
@@ -83,9 +84,8 @@
   },
   {
    "type": "photo",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cannabis_gummies_with_cannabis_leaf_on_stone_surface.jpg",
-   "fit": "fill",
-   "focus": 0.5,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Delta_8_THC_Gummies.jpg",
+   "credit": "Elsa Olofsson / CBD Oracle (CC BY 2.0)",
    "zoom": [
     1.0,
     1.1
@@ -158,6 +158,348 @@
    "dur": 2.8,
    "kicker": "Industry says",
    "text": "*200,000* jobs at risk"
+  }
+ ],
+ "words": [
+  {
+   "text": "Most",
+   "start": 0.05,
+   "end": 0.308
+  },
+  {
+   "text": "hemp",
+   "start": 0.308,
+   "end": 0.565
+  },
+  {
+   "text": "T",
+   "start": 0.565,
+   "end": 0.72
+  },
+  {
+   "text": "H",
+   "start": 0.72,
+   "end": 0.874
+  },
+  {
+   "text": "C",
+   "start": 0.874,
+   "end": 1.029
+  },
+  {
+   "text": "gummies",
+   "start": 1.029,
+   "end": 1.441
+  },
+  {
+   "text": "and",
+   "start": 1.441,
+   "end": 1.647
+  },
+  {
+   "text": "drinks",
+   "start": 1.647,
+   "end": 2.007
+  },
+  {
+   "text": "are",
+   "start": 2.007,
+   "end": 2.213
+  },
+  {
+   "text": "now",
+   "start": 2.213,
+   "end": 2.419
+  },
+  {
+   "text": "banned.",
+   "start": 2.419,
+   "end": 2.78
+  },
+  {
+   "text": "The",
+   "start": 3.27,
+   "end": 3.474
+  },
+  {
+   "text": "federal",
+   "start": 3.474,
+   "end": 3.882
+  },
+  {
+   "text": "limit",
+   "start": 3.882,
+   "end": 4.188
+  },
+  {
+   "text": "took",
+   "start": 4.188,
+   "end": 4.443
+  },
+  {
+   "text": "effect",
+   "start": 4.443,
+   "end": 4.799
+  },
+  {
+   "text": "Friday,",
+   "start": 4.799,
+   "end": 5.156
+  },
+  {
+   "text": "A",
+   "start": 5.156,
+   "end": 5.309
+  },
+  {
+   "text": "P",
+   "start": 5.309,
+   "end": 5.462
+  },
+  {
+   "text": "reports.",
+   "start": 5.462,
+   "end": 5.87
+  },
+  {
+   "text": "Each",
+   "start": 6.36,
+   "end": 6.634
+  },
+  {
+   "text": "container",
+   "start": 6.634,
+   "end": 7.181
+  },
+  {
+   "text": "can",
+   "start": 7.181,
+   "end": 7.4
+  },
+  {
+   "text": "hold",
+   "start": 7.4,
+   "end": 7.674
+  },
+  {
+   "text": "just",
+   "start": 7.674,
+   "end": 7.948
+  },
+  {
+   "text": "point",
+   "start": 7.948,
+   "end": 8.277
+  },
+  {
+   "text": "four",
+   "start": 8.277,
+   "end": 8.55
+  },
+  {
+   "text": "milligrams",
+   "start": 8.55,
+   "end": 9.153
+  },
+  {
+   "text": "of",
+   "start": 9.153,
+   "end": 9.317
+  },
+  {
+   "text": "T",
+   "start": 9.317,
+   "end": 9.481
+  },
+  {
+   "text": "H",
+   "start": 9.481,
+   "end": 9.646
+  },
+  {
+   "text": "C.",
+   "start": 9.646,
+   "end": 9.81
+  },
+  {
+   "text": "So",
+   "start": 10.31,
+   "end": 10.471
+  },
+  {
+   "text": "a",
+   "start": 10.471,
+   "end": 10.578
+  },
+  {
+   "text": "five",
+   "start": 10.578,
+   "end": 10.846
+  },
+  {
+   "text": "milligram",
+   "start": 10.846,
+   "end": 11.381
+  },
+  {
+   "text": "gummy",
+   "start": 11.381,
+   "end": 11.703
+  },
+  {
+   "text": "is",
+   "start": 11.703,
+   "end": 11.864
+  },
+  {
+   "text": "nearly",
+   "start": 11.864,
+   "end": 12.239
+  },
+  {
+   "text": "thirteen",
+   "start": 12.239,
+   "end": 12.721
+  },
+  {
+   "text": "times",
+   "start": 12.721,
+   "end": 13.042
+  },
+  {
+   "text": "over.",
+   "start": 13.042,
+   "end": 13.31
+  },
+  {
+   "text": "Licensed",
+   "start": 13.78,
+   "end": 14.259
+  },
+  {
+   "text": "marijuana",
+   "start": 14.259,
+   "end": 14.791
+  },
+  {
+   "text": "dispensaries",
+   "start": 14.791,
+   "end": 15.482
+  },
+  {
+   "text": "aren't",
+   "start": 15.482,
+   "end": 15.801
+  },
+  {
+   "text": "affected.",
+   "start": 15.801,
+   "end": 16.28
+  },
+  {
+   "text": "But",
+   "start": 16.74,
+   "end": 16.934
+  },
+  {
+   "text": "industry",
+   "start": 16.934,
+   "end": 17.371
+  },
+  {
+   "text": "groups",
+   "start": 17.371,
+   "end": 17.711
+  },
+  {
+   "text": "say",
+   "start": 17.711,
+   "end": 17.905
+  },
+  {
+   "text": "two",
+   "start": 17.905,
+   "end": 18.099
+  },
+  {
+   "text": "hundred",
+   "start": 18.099,
+   "end": 18.488
+  },
+  {
+   "text": "thousand",
+   "start": 18.488,
+   "end": 18.925
+  },
+  {
+   "text": "jobs",
+   "start": 18.925,
+   "end": 19.167
+  },
+  {
+   "text": "are",
+   "start": 19.167,
+   "end": 19.362
+  },
+  {
+   "text": "at",
+   "start": 19.362,
+   "end": 19.507
+  },
+  {
+   "text": "risk.",
+   "start": 19.507,
+   "end": 19.75
+  },
+  {
+   "text": "Ban",
+   "start": 20.3,
+   "end": 20.56
+  },
+  {
+   "text": "or",
+   "start": 20.56,
+   "end": 20.755
+  },
+  {
+   "text": "regulate:",
+   "start": 20.755,
+   "end": 21.34
+  },
+  {
+   "text": "which",
+   "start": 21.62,
+   "end": 21.811
+  },
+  {
+   "text": "would",
+   "start": 21.811,
+   "end": 22.003
+  },
+  {
+   "text": "you",
+   "start": 22.003,
+   "end": 22.13
+  },
+  {
+   "text": "pick?",
+   "start": 22.13,
+   "end": 22.29
+  },
+  {
+   "text": "Tell",
+   "start": 22.7,
+   "end": 22.986
+  },
+  {
+   "text": "us",
+   "start": 22.986,
+   "end": 23.157
+  },
+  {
+   "text": "below.",
+   "start": 23.157,
+   "end": 23.5
   }
  ]
 }
