@@ -1,0 +1,12 @@
+{"id": "find-2026-12-12-unemployment", "find": [
+  {"probe": "https://www.kptv.com/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/", "in": 0, "sheet": true},
+  {"probe": "https://www.wfsb.com/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/", "in": 0, "sheet": true},
+  {"probe": "https://www.tmj4.com/science-and-tech/ai-powered-attacks-target-unemployment-systems-in-at-least-17-states", "in": 0, "sheet": true},
+  {"probe": "https://www.news5cleveland.com/news/local-news/we-follow-through/cybercriminals-like-those-who-attacked-ohios-unemployment-system-now-using-ai-to-stay-ahead-of-security", "in": 0, "sheet": true},
+  {"commons": "Frances Perkins Building", "kind": "image"},
+  {"commons": "Wes Moore", "kind": "image"},
+  {"commons": "Texas Workforce Commission", "kind": "image"},
+  {"commons": "unemployment office line", "kind": "image"},
+  {"commons": "Maryland State House", "kind": "image"},
+  {"commons": "computer hacker", "kind": "video"}
+]}
