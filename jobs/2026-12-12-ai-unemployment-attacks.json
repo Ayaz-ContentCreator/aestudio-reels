@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-12-ai-unemployment-attacks",
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "A I attacks hit unemployment systems in at least seventeen states. At least seven took their sites offline, A P reports. Officials saw a spike in claims filed for dead people. Some claimants' emails and bank details were changed too. So the Labor Department has an open criminal probe, C B S reports. Here's what it means for you. On benefits? Check your account and watch for phishing. Which state are you in? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "A I attacks",
+   "text": "AI attacks"
+  },
+  {
+   "match": "seventeen",
+   "text": "17",
+   "em": true
+  },
+  {
+   "match": "At least seven",
+   "text": "At least 7",
+   "em": true
+  },
+  {
+   "match": "A P reports",
+   "text": "AP reports."
+  },
+  {
+   "match": "C B S reports",
+   "text": "CBS reports."
+  }
+ ],
+ "emphasis": [
+  "offline",
+  "dead",
+  "bank",
+  "criminal",
+  "phishing"
+ ],
+ "scenes": [
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/6963744/6963744-hd_1920_1080_25fps.mp4",
+   "in": 1.0,
+   "fit": "fill",
+   "focus": 0.5,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "At least seven",
+   "kicker": "Sites offline",
+   "value": 7,
+   "suffix": "+",
+   "sub": "states took unemployment sites down",
+   "source": "AP"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Texas_Workforce_Commission_%2854986345982%29.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Officials saw a"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/7560581/7560581-hd_1920_1080_25fps.mp4",
+   "in": 1.0,
+   "fit": "fill",
+   "focus": 0.5,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Some claimants' emails"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "So the Labor"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Here's what it"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/10527947/10527947-hd_1920_1080_30fps.mp4",
+   "in": 1.0,
+   "fit": "fill",
+   "focus": 0.72,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "On benefits"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Which state are",
+   "kicker": "Your take",
+   "text": "Which *state* are you in?",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI, tech & US news"
+  }
+ ],
+ "titles": [
+  {
+   "style": "hook",
+   "until": "seventeen states",
+   "kicker": "AI · Cybersecurity",
+   "text": "AI attacks hit jobless systems in *17 states*"
+  },
+  {
+   "style": "label",
+   "at": "Officials saw a",
+   "dur": 2.8,
+   "kicker": "Red flag",
+   "text": "Claims for *dead people*"
+  },
+  {
+   "style": "label",
+   "at": "Some claimants' emails",
+   "dur": 2.8,
+   "kicker": "Also flagged",
+   "text": "Changed *bank details*"
+  },
+  {
+   "style": "label",
+   "at": "So the Labor",
+   "dur": 2.8,
+   "kicker": "Labor Dept.",
+   "text": "*Criminal* probe open"
+  },
+  {
+   "style": "label",
+   "at": "On benefits",
+   "dur": 2.8,
+   "kicker": "If you claim",
+   "text": "Watch for *phishing*"
+  }
+ ]
+}
