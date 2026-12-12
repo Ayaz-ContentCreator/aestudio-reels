@@ -168,5 +168,387 @@
    "kicker": "If you claim",
    "text": "Watch for *phishing*"
   }
+ ],
+ "words": [
+  {
+   "text": "A",
+   "start": 0.05,
+   "end": 0.159
+  },
+  {
+   "text": "I",
+   "start": 0.159,
+   "end": 0.269
+  },
+  {
+   "text": "attacks",
+   "start": 0.269,
+   "end": 0.641
+  },
+  {
+   "text": "hit",
+   "start": 0.641,
+   "end": 0.838
+  },
+  {
+   "text": "unemployment",
+   "start": 0.838,
+   "end": 1.429
+  },
+  {
+   "text": "systems",
+   "start": 1.429,
+   "end": 1.801
+  },
+  {
+   "text": "in",
+   "start": 1.801,
+   "end": 1.954
+  },
+  {
+   "text": "at",
+   "start": 1.954,
+   "end": 2.107
+  },
+  {
+   "text": "least",
+   "start": 2.107,
+   "end": 2.392
+  },
+  {
+   "text": "seventeen",
+   "start": 2.392,
+   "end": 2.852
+  },
+  {
+   "text": "states.",
+   "start": 2.852,
+   "end": 3.18
+  },
+  {
+   "text": "At",
+   "start": 3.69,
+   "end": 3.862
+  },
+  {
+   "text": "least",
+   "start": 3.862,
+   "end": 4.181
+  },
+  {
+   "text": "seven",
+   "start": 4.181,
+   "end": 4.501
+  },
+  {
+   "text": "took",
+   "start": 4.501,
+   "end": 4.771
+  },
+  {
+   "text": "their",
+   "start": 4.771,
+   "end": 5.09
+  },
+  {
+   "text": "sites",
+   "start": 5.09,
+   "end": 5.409
+  },
+  {
+   "text": "offline,",
+   "start": 5.409,
+   "end": 5.827
+  },
+  {
+   "text": "A",
+   "start": 5.827,
+   "end": 5.95
+  },
+  {
+   "text": "P",
+   "start": 5.95,
+   "end": 6.072
+  },
+  {
+   "text": "reports.",
+   "start": 6.072,
+   "end": 6.49
+  },
+  {
+   "text": "Officials",
+   "start": 6.98,
+   "end": 7.439
+  },
+  {
+   "text": "saw",
+   "start": 7.439,
+   "end": 7.636
+  },
+  {
+   "text": "a",
+   "start": 7.636,
+   "end": 7.745
+  },
+  {
+   "text": "spike",
+   "start": 7.745,
+   "end": 8.029
+  },
+  {
+   "text": "in",
+   "start": 8.029,
+   "end": 8.183
+  },
+  {
+   "text": "claims",
+   "start": 8.183,
+   "end": 8.511
+  },
+  {
+   "text": "filed",
+   "start": 8.511,
+   "end": 8.795
+  },
+  {
+   "text": "for",
+   "start": 8.795,
+   "end": 8.992
+  },
+  {
+   "text": "dead",
+   "start": 8.992,
+   "end": 9.232
+  },
+  {
+   "text": "people.",
+   "start": 9.232,
+   "end": 9.56
+  },
+  {
+   "text": "Some",
+   "start": 10.04,
+   "end": 10.295
+  },
+  {
+   "text": "claimants'",
+   "start": 10.295,
+   "end": 10.783
+  },
+  {
+   "text": "emails",
+   "start": 10.783,
+   "end": 11.131
+  },
+  {
+   "text": "and",
+   "start": 11.131,
+   "end": 11.34
+  },
+  {
+   "text": "bank",
+   "start": 11.34,
+   "end": 11.596
+  },
+  {
+   "text": "details",
+   "start": 11.596,
+   "end": 11.991
+  },
+  {
+   "text": "were",
+   "start": 11.991,
+   "end": 12.246
+  },
+  {
+   "text": "changed",
+   "start": 12.246,
+   "end": 12.641
+  },
+  {
+   "text": "too.",
+   "start": 12.641,
+   "end": 12.85
+  },
+  {
+   "text": "So",
+   "start": 13.26,
+   "end": 13.32
+  },
+  {
+   "text": "the",
+   "start": 13.32,
+   "end": 13.44
+  },
+  {
+   "text": "Labor",
+   "start": 13.44,
+   "end": 13.64
+  },
+  {
+   "text": "Department",
+   "start": 13.64,
+   "end": 14.04
+  },
+  {
+   "text": "has",
+   "start": 14.04,
+   "end": 14.28
+  },
+  {
+   "text": "an",
+   "start": 14.28,
+   "end": 14.42
+  },
+  {
+   "text": "open",
+   "start": 14.42,
+   "end": 14.72
+  },
+  {
+   "text": "criminal",
+   "start": 14.72,
+   "end": 15.12
+  },
+  {
+   "text": "probe,",
+   "start": 15.12,
+   "end": 15.46
+  },
+  {
+   "text": "C",
+   "start": 15.74,
+   "end": 15.847
+  },
+  {
+   "text": "B",
+   "start": 15.847,
+   "end": 15.953
+  },
+  {
+   "text": "S",
+   "start": 15.953,
+   "end": 16.06
+  },
+  {
+   "text": "reports.",
+   "start": 16.06,
+   "end": 16.64
+  },
+  {
+   "text": "Here's",
+   "start": 17.3,
+   "end": 17.56
+  },
+  {
+   "text": "what",
+   "start": 17.56,
+   "end": 17.64
+  },
+  {
+   "text": "it",
+   "start": 17.64,
+   "end": 17.72
+  },
+  {
+   "text": "means",
+   "start": 17.72,
+   "end": 17.94
+  },
+  {
+   "text": "for",
+   "start": 17.94,
+   "end": 18.14
+  },
+  {
+   "text": "you.",
+   "start": 18.14,
+   "end": 18.4
+  },
+  {
+   "text": "On",
+   "start": 18.84,
+   "end": 18.94
+  },
+  {
+   "text": "benefits?",
+   "start": 18.94,
+   "end": 19.34
+  },
+  {
+   "text": "Check",
+   "start": 20.0,
+   "end": 20.06
+  },
+  {
+   "text": "your",
+   "start": 20.06,
+   "end": 20.22
+  },
+  {
+   "text": "account",
+   "start": 20.22,
+   "end": 20.58
+  },
+  {
+   "text": "and",
+   "start": 20.58,
+   "end": 20.78
+  },
+  {
+   "text": "watch",
+   "start": 20.78,
+   "end": 21.0
+  },
+  {
+   "text": "for",
+   "start": 21.0,
+   "end": 21.26
+  },
+  {
+   "text": "phishing.",
+   "start": 21.26,
+   "end": 21.64
+  },
+  {
+   "text": "Which",
+   "start": 22.06,
+   "end": 22.18
+  },
+  {
+   "text": "state",
+   "start": 22.18,
+   "end": 22.44
+  },
+  {
+   "text": "are",
+   "start": 22.44,
+   "end": 22.6
+  },
+  {
+   "text": "you",
+   "start": 22.6,
+   "end": 22.74
+  },
+  {
+   "text": "in?",
+   "start": 22.74,
+   "end": 22.98
+  },
+  {
+   "text": "Tell",
+   "start": 23.36,
+   "end": 23.5
+  },
+  {
+   "text": "us",
+   "start": 23.5,
+   "end": 23.7
+  },
+  {
+   "text": "below.",
+   "start": 23.7,
+   "end": 24.0
+  }
  ]
 }
