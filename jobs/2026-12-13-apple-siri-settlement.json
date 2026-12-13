@@ -1,0 +1,335 @@
+{
+ "id": "2026-12-13-apple-siri-settlement",
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "Bought an iPhone sixteen? Apple may owe you up to ninety-five dollars. It's a two hundred fifty million dollar Siri settlement, C B S reports. Buyers say promised Siri A I features never arrived. U S buyers of an iPhone fifteen Pro, Pro Max, or any sixteen qualify. Bought June twenty twenty-four to March twenty twenty-five. File by December twenty-first. Current estimate: twenty-five dollars per phone. Which iPhone are you on? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "iPhone sixteen",
+   "text": "iPhone 16"
+  },
+  {
+   "match": "ninety-five dollars",
+   "text": "$95.",
+   "em": true
+  },
+  {
+   "match": "two hundred fifty million dollar",
+   "text": "$250 million",
+   "em": true
+  },
+  {
+   "match": "C B S reports",
+   "text": "CBS reports."
+  },
+  {
+   "match": "A I features",
+   "text": "AI features"
+  },
+  {
+   "match": "U S buyers",
+   "text": "US buyers"
+  },
+  {
+   "match": "iPhone fifteen Pro",
+   "text": "iPhone 15 Pro"
+  },
+  {
+   "match": "any sixteen",
+   "text": "any 16"
+  },
+  {
+   "match": "June twenty twenty-four",
+   "text": "June 2024"
+  },
+  {
+   "match": "March twenty twenty-five",
+   "text": "March 2025."
+  },
+  {
+   "match": "December twenty-first",
+   "text": "Dec. 21.",
+   "em": true
+  },
+  {
+   "match": "twenty-five dollars",
+   "text": "$25",
+   "em": true
+  }
+ ],
+ "emphasis": [
+  "Siri",
+  "never",
+  "qualify",
+  "estimate"
+ ],
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/IPhone_16_Pro_series.jpg",
+   "fit": "fill",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.02
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/IPhone_16_Pro_Max_Desert_Titanium_Rear.png",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "Apple may"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/IPhone_16_Pro_series.jpg",
+   "fit": "fill",
+   "focus": [
+    0.72,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "up to"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "It's a two",
+   "kicker": "Siri settlement",
+   "value": 250,
+   "prefix": "$",
+   "suffix": "M",
+   "sub": "Apple settlement fund",
+   "source": "CBS News"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Apple_Park_aerial_view%2C_June_2024.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "Siri settlement"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Apple_Store_LA.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "C B S"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Apple_AI.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "Buyers say"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/IPhone_16_Pro_Max_screen.png",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "features never"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/IPhone_15_pro_model.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "U S buyers"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/IPhone_16_Pro_series.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "or any sixteen"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/IPhone_16_packaging_%282025-12-01%29.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "Bought June"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Front_of_iPhone_15_Pro_Max.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "to March"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "File by"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/United_States_one-hundred-dollar_bill.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "Current estimate"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/IPhone_16_Pro_Max_Desert_Titanium_Rear.png",
+   "fit": "fill",
+   "focus": [
+    0.3,
+    0.35
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "per phone"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Which iPhone are",
+   "kicker": "Your take",
+   "text": "Which *iPhone* are you on?",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
+ ],
+ "titles": [
+  {
+   "style": "hook",
+   "until": "owe you",
+   "kicker": "Tech · Apple",
+   "text": "Apple may owe you *$95*"
+  },
+  {
+   "style": "label",
+   "at": "up to",
+   "dur": 2.0,
+   "kicker": "Per iPhone",
+   "text": "Up to *$95*"
+  },
+  {
+   "style": "label",
+   "at": "Siri settlement",
+   "dur": 2.0,
+   "kicker": "Apple",
+   "text": "*Siri* settlement"
+  },
+  {
+   "style": "label",
+   "at": "Buyers say",
+   "dur": 2.0,
+   "kicker": "The claim",
+   "text": "Siri *AI* features"
+  },
+  {
+   "style": "label",
+   "at": "features never",
+   "dur": 2.0,
+   "kicker": "Buyers say",
+   "text": "Never *arrived*"
+  },
+  {
+   "style": "label",
+   "at": "U S buyers",
+   "dur": 2.2,
+   "kicker": "US buyers",
+   "text": "*iPhone 15 Pro* & Pro Max"
+  },
+  {
+   "style": "label",
+   "at": "or any sixteen",
+   "dur": 2.0,
+   "kicker": "Also",
+   "text": "Any *iPhone 16*"
+  },
+  {
+   "style": "label",
+   "at": "Bought June",
+   "dur": 2.0,
+   "kicker": "Bought from",
+   "text": "*June 2024*"
+  },
+  {
+   "style": "label",
+   "at": "to March",
+   "dur": 2.0,
+   "kicker": "Through",
+   "text": "*March 2025*"
+  },
+  {
+   "style": "label",
+   "at": "File by",
+   "dur": 2.0,
+   "kicker": "Deadline",
+   "text": "File by *Dec. 21*"
+  },
+  {
+   "style": "label",
+   "at": "Current estimate",
+   "dur": 2.0,
+   "kicker": "Current estimate",
+   "text": "*$25* per phone"
+  }
+ ]
+}
