@@ -1,0 +1,11 @@
+{"id": "find-2026-12-13-siri", "find": [
+  {"commons": "iPhone 16 Pro", "kind": "image", "limit": 12},
+  {"commons": "iPhone 16", "kind": "image", "limit": 12},
+  {"commons": "iPhone 15 Pro", "kind": "image", "limit": 10},
+  {"commons": "Siri", "kind": "image", "limit": 10},
+  {"commons": "Apple Intelligence", "kind": "image", "limit": 10},
+  {"commons": "Apple Store", "kind": "image", "limit": 10},
+  {"commons": "Apple Park", "kind": "image", "limit": 6},
+  {"commons": "United States one hundred dollar bill", "kind": "image", "limit": 6},
+  {"commons": "iPhone", "kind": "video", "limit": 8}
+]}
