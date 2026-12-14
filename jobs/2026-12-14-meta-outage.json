@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-14-meta-outage",
+ "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "script": "Thirty-four thousand Americans reported Instagram down Sunday night. Facebook, WhatsApp and Meta's Muse A I broke too, Reuters reports. Users from Britain to India hit errors. Even Meta's ad tools went down. So was it a hack? Meta says no. A spokesperson blamed a technical issue in an internal system. Not a cyberattack. Services were back Monday. Which Meta app do you miss most when it's down? Tell us below.",
+ "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "display": [
+  {"match": "Thirty-four thousand", "text": "34,000", "em": true},
+  {"match": "Muse A I", "text": "Muse AI"}
+ ],
+ "emphasis": ["Instagram", "hack", "internal", "Monday"],
+ "scenes": [
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Instagram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849897226292%29.jpg", "fit": "fill", "focus": [0.45, 0.45], "zoom": [1.3, 1.15]},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "Instagram down"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Facebook_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896915791%29.jpg", "fit": "fill", "focus": [0.5, 0.45], "zoom": [1.12, 1.0], "at": "Facebook"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Whatsapp_app_icon_on_smartphone_screen_%28perspective_render%29_%2849897226177%29.jpg", "fit": "fill", "focus": [0.45, 0.45], "zoom": [1.0, 1.12], "at": "Muse"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.12, 1.0], "at": "Reuters reports"},
+  {"type": "card", "card": "stat", "at": "Users from", "kicker": "Instagram · US", "value": 34000, "sub": "outage reports Sunday night", "source": "Reuters / Downdetector"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/8926175/8926175-hd_1920_1080_25fps.mp4", "in": 1.0, "fit": "fill", "focus": 0.38, "zoom": [1.0, 1.1], "credit": "STOCK VIDEO: Pexels", "at": "India hit"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Facebook_App_on_Mobile_Phone_%2846848249812%29.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.12], "at": "Even Meta's"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/6963744/6963744-hd_1920_1080_25fps.mp4", "in": 1.0, "fit": "fill", "focus": 0.4, "zoom": [1.0, 1.1], "credit": "STOCK VIDEO: Pexels", "at": "So was"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg", "fit": "fill", "focus": 0.25, "zoom": [1.0, 1.12], "at": "Meta says no"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/10527947/10527947-hd_1920_1080_30fps.mp4", "in": 1.0, "fit": "fill", "focus": 0.72, "zoom": [1.0, 1.1], "credit": "STOCK VIDEO: Pexels", "at": "A spokesperson"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Data_centers_in_Ashburn.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.12, 1.0], "at": "internal system"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/7560581/7560581-hd_1920_1080_25fps.mp4", "in": 1.0, "fit": "fill", "focus": 0.45, "zoom": [1.0, 1.1], "credit": "STOCK VIDEO: Pexels", "at": "Not a cyberattack"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Instagram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849897226292%29.jpg", "fit": "fill", "focus": [0.3, 0.5], "zoom": [1.12, 1.0], "at": "Services were"},
+  {"type": "card", "card": "end", "at": "Which Meta app", "kicker": "Your take", "text": "Which Meta app do you miss *most?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+ ],
+ "titles": [
+  {"style": "hook", "until": "Sunday night", "kicker": "Tech · Meta", "text": "*34,000* Instagram outage reports"},
+  {"style": "label", "at": "Facebook", "dur": 2.0, "kicker": "Also down", "text": "Facebook & *WhatsApp*"},
+  {"style": "label", "at": "Muse", "dur": 2.0, "kicker": "Meta AI", "text": "*Muse AI* too"},
+  {"style": "label", "at": "India hit", "dur": 2.0, "kicker": "Worldwide", "text": "Britain to *India*"},
+  {"style": "label", "at": "Even Meta's", "dur": 2.0, "kicker": "Advertisers", "text": "*Ad tools* down"},
+  {"style": "label", "at": "So was", "dur": 1.8, "kicker": "The question", "text": "Was it a *hack?*"},
+  {"style": "label", "at": "A spokesperson", "dur": 2.2, "kicker": "Meta says", "text": "*Internal* system issue"},
+  {"style": "label", "at": "Not a cyberattack", "dur": 1.8, "kicker": "Meta says", "text": "Not a *cyberattack*"},
+  {"style": "label", "at": "Services were", "dur": 2.0, "kicker": "Monday", "text": "Services *restored*"}
+ ]
+}
