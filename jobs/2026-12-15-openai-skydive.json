@@ -1,42 +1,303 @@
 {
  "id": "2026-12-15-openai-skydive",
- "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
  "script": "Chat G P T can now run your Mac by voice. OpenAI launched Skydive on Monday. It watches your screen, then clicks and types. OpenAI says it's over ten times faster than before. Tasks fell from eleven minutes to about two. But it pauses before sending messages or deleting files. Move your mouse, and you take over. It's Mac only for now. Which task would you hand it first? Tell us below.",
- "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
  "display": [
-  {"match": "Chat G P T", "text": "ChatGPT"},
-  {"match": "ten times", "text": "10x", "em": true},
-  {"match": "eleven minutes", "text": "11 minutes"},
-  {"match": "about two", "text": "about 2"}
+  {
+   "match": "Chat G P T",
+   "text": "ChatGPT"
+  },
+  {
+   "match": "ten times",
+   "text": "10x",
+   "em": true
+  },
+  {
+   "match": "eleven minutes",
+   "text": "11 minutes"
+  },
+  {
+   "match": "about two",
+   "text": "about 2"
+  }
  ],
- "emphasis": ["Skydive", "faster", "pauses", "mouse"],
+ "emphasis": [
+  "Skydive",
+  "faster",
+  "pauses",
+  "mouse"
+ ],
  "scenes": [
-  {"type": "video", "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4", "in": 4.0, "credit": "VIDEO: OpenAI", "fit": "fill", "focus": [0.5, 0.4], "zoom": [1.12, 1.0]},
-  {"type": "video", "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4", "in": 8.0, "credit": "VIDEO: OpenAI", "fit": "fill", "focus": 0.55, "zoom": [1.0, 1.12], "at": "run your Mac"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg", "fit": "fill", "focus": [0.5, 0.45], "zoom": [1.12, 1.0], "at": "OpenAI launched"},
-  {"type": "video", "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4", "in": 38.0, "credit": "VIDEO: OpenAI", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.12], "at": "Skydive on Monday"},
-  {"type": "video", "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4", "in": 46.0, "credit": "VIDEO: OpenAI", "fit": "fill", "focus": 0.55, "zoom": [1.12, 1.0], "at": "It watches"},
-  {"type": "video", "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4", "in": 18.0, "credit": "VIDEO: OpenAI", "fit": "fill", "focus": 0.6, "zoom": [1.0, 1.12], "at": "then clicks"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg", "fit": "fill", "focus": [0.5, 0.7], "zoom": [1.0, 1.12], "at": "OpenAI says"},
-  {"type": "card", "card": "stat", "at": "over ten times", "kicker": "OpenAI says", "value": 10, "suffix": "x", "sub": "faster than its old computer use", "source": "OpenAI"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/MacBook_Neo_Blush.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.12, 1.0], "at": "Tasks fell"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Macbook_Air.png", "fit": "fill", "focus": 0.4, "zoom": [1.0, 1.12], "at": "to about two"},
-  {"type": "video", "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4", "in": 52.0, "credit": "VIDEO: OpenAI", "fit": "fill", "focus": 0.45, "zoom": [1.12, 1.0], "at": "But it pauses"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Screenshot_of_OpenAI_Codex.png", "fit": "fill", "focus": 0.3, "zoom": [1.0, 1.12], "at": "or deleting"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hand_on_the_computer_mouse_-_50202556601.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.12, 1.0], "at": "Move your mouse"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hand_on_the_computer_mouse_-_50202556601.jpg", "fit": "fill", "focus": [0.3, 0.6], "zoom": [1.0, 1.12], "at": "you take over"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/MacBook_Neo_Blush.jpg", "fit": "fill", "focus": 0.25, "zoom": [1.12, 1.0], "at": "It's Mac only"},
-  {"type": "card", "card": "end", "at": "Which task", "kicker": "Your take", "text": "Which task would you hand it *first?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+  {
+   "type": "video",
+   "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4",
+   "in": 4.0,
+   "credit": "VIDEO: OpenAI",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "type": "video",
+   "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4",
+   "in": 8.0,
+   "credit": "VIDEO: OpenAI",
+   "fit": "fill",
+   "focus": 0.55,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "run your Mac"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "OpenAI launched"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4",
+   "in": 38.0,
+   "credit": "VIDEO: OpenAI",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "Skydive on Monday"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4",
+   "in": 46.0,
+   "credit": "VIDEO: OpenAI",
+   "fit": "fill",
+   "focus": 0.55,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "It watches"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4",
+   "in": 18.0,
+   "credit": "VIDEO: OpenAI",
+   "fit": "fill",
+   "focus": 0.6,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "then clicks"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "OpenAI says"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "over ten times",
+   "kicker": "OpenAI says",
+   "value": 10,
+   "suffix": "x",
+   "sub": "faster than its old computer use",
+   "source": "OpenAI"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/MacBook_Neo_Blush.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "Tasks fell"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Macbook_Air.png",
+   "fit": "fill",
+   "focus": 0.4,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "to about two"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4",
+   "in": 56.0,
+   "credit": "VIDEO: OpenAI",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "But it pauses"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Macbook_Air.png",
+   "fit": "fill",
+   "focus": [
+    0.75,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "or deleting"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hand_on_the_computer_mouse_-_50202556601.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "Move your mouse"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hand_on_the_computer_mouse_-_50202556601.jpg",
+   "fit": "fill",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "at": "you take over"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/MacBook_Neo_Blush.jpg",
+   "fit": "fill",
+   "focus": 0.25,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "at": "It's Mac only"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Which task",
+   "kicker": "Your take",
+   "text": "Which task would you hand it *first?*",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
  ],
  "titles": [
-  {"style": "hook", "until": "by voice", "kicker": "AI · ChatGPT", "text": "ChatGPT now runs your *Mac*"},
-  {"style": "label", "at": "OpenAI launched", "dur": 1.8, "kicker": "OpenAI", "text": "Meet *Skydive*"},
-  {"style": "label", "at": "It watches", "dur": 1.8, "kicker": "How it works", "text": "Sees your *screen*"},
-  {"style": "label", "at": "then clicks", "dur": 1.8, "kicker": "Then", "text": "Clicks & *types*"},
-  {"style": "label", "at": "Tasks fell", "dur": 2.0, "kicker": "OpenAI tests", "text": "From *11 min* to about 2"},
-  {"style": "label", "at": "But it pauses", "dur": 2.0, "kicker": "Safety", "text": "Asks before *sending*"},
-  {"style": "label", "at": "or deleting", "dur": 1.8, "kicker": "Safety", "text": "Or *deleting* files"},
-  {"style": "label", "at": "Move your mouse", "dur": 2.0, "kicker": "You're in control", "text": "Move your *mouse*"},
-  {"style": "label", "at": "It's Mac only", "dur": 1.8, "kicker": "Availability", "text": "*Mac* only, for now"}
+  {
+   "style": "hook",
+   "until": "by voice",
+   "kicker": "AI · ChatGPT",
+   "text": "ChatGPT now runs your *Mac*"
+  },
+  {
+   "style": "label",
+   "at": "OpenAI launched",
+   "dur": 1.8,
+   "kicker": "OpenAI",
+   "text": "Meet *Skydive*"
+  },
+  {
+   "style": "label",
+   "at": "It watches",
+   "dur": 1.8,
+   "kicker": "How it works",
+   "text": "Sees your *screen*"
+  },
+  {
+   "style": "label",
+   "at": "then clicks",
+   "dur": 1.8,
+   "kicker": "Then",
+   "text": "Clicks & *types*"
+  },
+  {
+   "style": "label",
+   "at": "Tasks fell",
+   "dur": 2.0,
+   "kicker": "OpenAI tests",
+   "text": "From *11 min* to about 2"
+  },
+  {
+   "style": "label",
+   "at": "But it pauses",
+   "dur": 2.0,
+   "kicker": "Safety",
+   "text": "Asks before *sending*"
+  },
+  {
+   "style": "label",
+   "at": "or deleting",
+   "dur": 1.8,
+   "kicker": "Safety",
+   "text": "Or *deleting* files"
+  },
+  {
+   "style": "label",
+   "at": "Move your mouse",
+   "dur": 2.0,
+   "kicker": "You're in control",
+   "text": "Move your *mouse*"
+  },
+  {
+   "style": "label",
+   "at": "It's Mac only",
+   "dur": 1.8,
+   "kicker": "Availability",
+   "text": "*Mac* only, for now"
+  }
  ]
 }
