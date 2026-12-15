@@ -1,0 +1,10 @@
+{"id": "find-2026-12-15-skydive", "find": [
+  {"probe": "https://videos.ctfassets.net/jdtwqhzvc2n1/1CoFPniFRcFBFN5kmflDIS/129fb5c3466526561b0b6f0580751bbd/Hero_Video.mp4", "in": 0, "sheet": true},
+  {"commons": "ChatGPT", "kind": "image", "limit": 12},
+  {"commons": "OpenAI", "kind": "image", "limit": 10},
+  {"commons": "Sam Altman", "kind": "image", "limit": 8},
+  {"commons": "MacBook", "kind": "image", "limit": 10},
+  {"commons": "macOS desktop", "kind": "image", "limit": 8},
+  {"commons": "computer mouse hand", "kind": "image", "limit": 6},
+  {"commons": "laptop typing", "kind": "video", "limit": 8}
+]}
