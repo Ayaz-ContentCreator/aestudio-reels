@@ -219,5 +219,382 @@
    "kicker": "Netherlands price",
    "text": "*€99* a month"
   }
+ ],
+ "words": [
+  {
+   "text": "Tesla's",
+   "start": 0.0,
+   "end": 0.452
+  },
+  {
+   "text": "Full",
+   "start": 0.452,
+   "end": 0.71
+  },
+  {
+   "text": "Self-Driving",
+   "start": 0.71,
+   "end": 1.484
+  },
+  {
+   "text": "just",
+   "start": 1.484,
+   "end": 1.742
+  },
+  {
+   "text": "won",
+   "start": 1.742,
+   "end": 1.935
+  },
+  {
+   "text": "a",
+   "start": 1.935,
+   "end": 2.065
+  },
+  {
+   "text": "vote",
+   "start": 2.065,
+   "end": 2.323
+  },
+  {
+   "text": "covering",
+   "start": 2.323,
+   "end": 2.839
+  },
+  {
+   "text": "twenty-seven",
+   "start": 2.839,
+   "end": 3.613
+  },
+  {
+   "text": "countries.",
+   "start": 3.613,
+   "end": 4.194
+  },
+  {
+   "text": "EU",
+   "start": 4.194,
+   "end": 4.323
+  },
+  {
+   "text": "states",
+   "start": 4.323,
+   "end": 4.71
+  },
+  {
+   "text": "backed",
+   "start": 4.71,
+   "end": 5.097
+  },
+  {
+   "text": "it",
+   "start": 5.097,
+   "end": 5.226
+  },
+  {
+   "text": "Tuesday,",
+   "start": 5.226,
+   "end": 5.677
+  },
+  {
+   "text": "Engadget",
+   "start": 5.677,
+   "end": 6.194
+  },
+  {
+   "text": "reports,",
+   "start": 6.194,
+   "end": 6.645
+  },
+  {
+   "text": "and",
+   "start": 6.645,
+   "end": 6.839
+  },
+  {
+   "text": "none",
+   "start": 6.839,
+   "end": 7.097
+  },
+  {
+   "text": "voted",
+   "start": 7.097,
+   "end": 7.419
+  },
+  {
+   "text": "against.",
+   "start": 7.419,
+   "end": 7.871
+  },
+  {
+   "text": "But",
+   "start": 7.871,
+   "end": 8.065
+  },
+  {
+   "text": "Tesla",
+   "start": 8.065,
+   "end": 8.387
+  },
+  {
+   "text": "gave",
+   "start": 8.387,
+   "end": 8.645
+  },
+  {
+   "text": "something",
+   "start": 8.645,
+   "end": 9.226
+  },
+  {
+   "text": "up.",
+   "start": 9.226,
+   "end": 9.355
+  },
+  {
+   "text": "In",
+   "start": 9.355,
+   "end": 9.484
+  },
+  {
+   "text": "Europe,",
+   "start": 9.484,
+   "end": 9.871
+  },
+  {
+   "text": "it",
+   "start": 9.871,
+   "end": 10.0
+  },
+  {
+   "text": "can't",
+   "start": 10.0,
+   "end": 10.48
+  },
+  {
+   "text": "use",
+   "start": 10.48,
+   "end": 10.96
+  },
+  {
+   "text": "that",
+   "start": 10.96,
+   "end": 11.2
+  },
+  {
+   "text": "name",
+   "start": 11.2,
+   "end": 11.42
+  },
+  {
+   "text": "anymore.",
+   "start": 11.42,
+   "end": 11.8
+  },
+  {
+   "text": "It's",
+   "start": 12.26,
+   "end": 12.42
+  },
+  {
+   "text": "now",
+   "start": 12.42,
+   "end": 12.58
+  },
+  {
+   "text": "Tesla",
+   "start": 12.58,
+   "end": 12.96
+  },
+  {
+   "text": "Assisted",
+   "start": 12.96,
+   "end": 13.32
+  },
+  {
+   "text": "Driving.",
+   "start": 13.32,
+   "end": 13.82
+  },
+  {
+   "text": "Here's",
+   "start": 14.34,
+   "end": 14.46
+  },
+  {
+   "text": "what",
+   "start": 14.46,
+   "end": 14.58
+  },
+  {
+   "text": "changes.",
+   "start": 14.58,
+   "end": 14.96
+  },
+  {
+   "text": "It",
+   "start": 15.62,
+   "end": 15.64
+  },
+  {
+   "text": "can't",
+   "start": 15.64,
+   "end": 15.88
+  },
+  {
+   "text": "drive",
+   "start": 15.88,
+   "end": 16.14
+  },
+  {
+   "text": "more",
+   "start": 16.14,
+   "end": 16.3
+  },
+  {
+   "text": "than",
+   "start": 16.3,
+   "end": 16.46
+  },
+  {
+   "text": "ten",
+   "start": 16.46,
+   "end": 16.73
+  },
+  {
+   "text": "percent",
+   "start": 16.73,
+   "end": 17.0
+  },
+  {
+   "text": "over",
+   "start": 17.0,
+   "end": 17.18
+  },
+  {
+   "text": "the",
+   "start": 17.18,
+   "end": 17.32
+  },
+  {
+   "text": "speed",
+   "start": 17.32,
+   "end": 17.58
+  },
+  {
+   "text": "limit.",
+   "start": 17.58,
+   "end": 17.88
+  },
+  {
+   "text": "Final",
+   "start": 18.42,
+   "end": 18.66
+  },
+  {
+   "text": "sign-off",
+   "start": 18.66,
+   "end": 19.2
+  },
+  {
+   "text": "is",
+   "start": 19.2,
+   "end": 19.42
+  },
+  {
+   "text": "due",
+   "start": 19.42,
+   "end": 19.64
+  },
+  {
+   "text": "in",
+   "start": 19.64,
+   "end": 19.86
+  },
+  {
+   "text": "January.",
+   "start": 19.86,
+   "end": 20.32
+  },
+  {
+   "text": "In",
+   "start": 20.94,
+   "end": 21.06
+  },
+  {
+   "text": "the",
+   "start": 21.06,
+   "end": 21.16
+  },
+  {
+   "text": "Netherlands,",
+   "start": 21.16,
+   "end": 21.52
+  },
+  {
+   "text": "it's",
+   "start": 21.86,
+   "end": 22.02
+  },
+  {
+   "text": "ninety-nine",
+   "start": 22.02,
+   "end": 22.56
+  },
+  {
+   "text": "euros",
+   "start": 22.56,
+   "end": 22.88
+  },
+  {
+   "text": "a",
+   "start": 22.88,
+   "end": 23.12
+  },
+  {
+   "text": "month.",
+   "start": 23.12,
+   "end": 23.32
+  },
+  {
+   "text": "What's",
+   "start": 23.66,
+   "end": 23.8
+  },
+  {
+   "text": "the",
+   "start": 23.8,
+   "end": 23.9
+  },
+  {
+   "text": "most",
+   "start": 23.9,
+   "end": 24.12
+  },
+  {
+   "text": "you'd",
+   "start": 24.12,
+   "end": 24.34
+  },
+  {
+   "text": "pay?",
+   "start": 24.34,
+   "end": 24.54
+  },
+  {
+   "text": "Tell",
+   "start": 24.92,
+   "end": 25.04
+  },
+  {
+   "text": "us",
+   "start": 25.04,
+   "end": 25.24
+  },
+  {
+   "text": "below.",
+   "start": 25.24,
+   "end": 25.54
+  }
  ]
 }
