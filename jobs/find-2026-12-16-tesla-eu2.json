@@ -1,0 +1,6 @@
+{"id": "find-2026-12-16-tesla-eu2", "find": [
+  {"commons": "Tesla Model Y", "kind": "image", "limit": 12},
+  {"commons": "Tesla Autopilot", "kind": "image", "limit": 10},
+  {"commons": "Tesla Model 3 interior", "kind": "image", "limit": 8},
+  {"commons": "Tesla Autopilot", "kind": "video", "limit": 8}
+]}
