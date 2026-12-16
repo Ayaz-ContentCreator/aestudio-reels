@@ -1,0 +1,12 @@
+{"id": "find-2026-12-16-tesla-eu", "find": [
+  {"commons": "Tesla Full Self-Driving", "kind": "image", "limit": 12},
+  {"commons": "Tesla Autopilot", "kind": "image", "limit": 10},
+  {"commons": "Tesla FSD screen", "kind": "image", "limit": 8},
+  {"commons": "Tesla Model Y 2025", "kind": "image", "limit": 10},
+  {"commons": "Tesla Model 3 Highland", "kind": "image", "limit": 8},
+  {"commons": "Tesla Autopilot", "kind": "video", "limit": 8},
+  {"commons": "Tesla driving", "kind": "video", "limit": 8},
+  {"commons": "Berlaymont flags", "kind": "image", "limit": 6},
+  {"commons": "Tesla Supercharger Europe", "kind": "image", "limit": 6},
+  {"commons": "speed limit sign Germany", "kind": "image", "limit": 4}
+]}
