@@ -1,36 +1,223 @@
 {
  "id": "2026-12-16-tesla-eu-approval",
- "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
- "script": "Tesla's F S D just won a vote covering twenty-seven countries. EU states backed it Tuesday, Engadget reports, and none voted against. But Tesla gave something up. In Europe, it's no longer called Full Self-Driving. It's Tesla Assisted Driving. Here's what changes. It can't drive more than ten percent over the speed limit. Final sign-off is due in January. In the Netherlands, it's ninety-nine euros a month. What's the most you'd pay? Tell us below.",
- "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "Tesla's Full Self-Driving just won a vote covering twenty-seven countries. EU states backed it Tuesday, Engadget reports, and none voted against. But Tesla gave something up. In Europe, it can't use that name anymore. It's now Tesla Assisted Driving. Here's what changes. It can't drive more than ten percent over the speed limit. Final sign-off is due in January. In the Netherlands, it's ninety-nine euros a month. What's the most you'd pay? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
  "display": [
-  {"match": "F S D", "text": "FSD"},
-  {"match": "twenty-seven", "text": "27", "em": true},
-  {"match": "ten percent", "text": "10%", "em": true},
-  {"match": "ninety-nine euros", "text": "€99", "em": true}
+  {
+   "match": "twenty-seven",
+   "text": "27",
+   "em": true
+  },
+  {
+   "match": "ten percent",
+   "text": "10%",
+   "em": true
+  },
+  {
+   "match": "ninety-nine euros",
+   "text": "€99",
+   "em": true
+  }
  ],
- "emphasis": ["none", "Assisted", "January", "speed"],
+ "emphasis": [
+  "none",
+  "Assisted",
+  "January",
+  "speed"
+ ],
  "scenes": [
-  {"type": "photo", "src": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/FSD-Hero-Still-Desktop.jpg", "credit": "PHOTO: Tesla", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.12, 1.0]},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tesla_Model_Y_facelift_001.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "EU states"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Tesla_Model_3_-_25_July_2025.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.1, 1.0], "at": "and none"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Elon_Musk_Presenting_Tesla%27s_Fully_Autonomous_Future_%2840705940233%29.jpg", "fit": "fill", "focus": [0.5, 0.4], "zoom": [1.0, 1.1], "at": "But Tesla"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Upgraded_Tesla_Model_3_-_2023_-_Interior.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.1, 1.0], "at": "In Europe"},
-  {"type": "photo", "src": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/FSD-Hero-Still-Desktop.jpg", "credit": "PHOTO: Tesla", "fit": "fill", "focus": [0.35, 0.5], "zoom": [1.0, 1.1], "at": "It's Tesla Assisted"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tesla_Model_3_%282023%29%2C_Japan%2C_steering.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.1, 1.0], "at": "Here's what changes"},
-  {"type": "card", "card": "stat", "at": "It can't drive", "kicker": "New EU limit", "value": 10, "suffix": "%", "sub": "max over the speed limit", "source": "Electrek, Engadget"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tesla_Model_Y_facelift_002.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "Final sign-off"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Tesla_Model_Y_%28Juniper%2C_facelift%29_%28front_three-quarter_view%29_at_Tesla_Osaka_Ibaraki.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.1, 1.0], "at": "In the Netherlands"},
-  {"type": "card", "card": "end", "at": "What's the most", "kicker": "Your take", "text": "What's the most you'd *pay?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+  {
+   "type": "photo",
+   "src": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/FSD-Hero-Still-Desktop.jpg",
+   "credit": "PHOTO: Tesla",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tesla_Model_Y_facelift_001.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "EU states"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Tesla_Model_3_-_25_July_2025.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "at": "and none"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Elon_Musk_Presenting_Tesla%27s_Fully_Autonomous_Future_%2840705940233%29.jpg",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "But Tesla"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Upgraded_Tesla_Model_3_-_2023_-_Interior.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "at": "In Europe"
+  },
+  {
+   "type": "photo",
+   "src": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/FSD-Hero-Still-Desktop.jpg",
+   "credit": "PHOTO: Tesla",
+   "fit": "fill",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "It's now Tesla"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tesla_Model_3_%282023%29%2C_Japan%2C_steering.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "at": "Here's what changes"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "It can't drive",
+   "kicker": "New EU limit",
+   "value": 10,
+   "suffix": "%",
+   "sub": "max over the speed limit",
+   "source": "Electrek, Engadget"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tesla_Model_Y_facelift_002.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Final sign-off"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Tesla_Model_Y_%28Juniper%2C_facelift%29_%28front_three-quarter_view%29_at_Tesla_Osaka_Ibaraki.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "at": "In the Netherlands"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "What's the most",
+   "kicker": "Your take",
+   "text": "What's the most you'd *pay?*",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
  ],
  "titles": [
-  {"style": "hook", "until": "twenty-seven countries", "kicker": "Tech · Tesla", "text": "Tesla FSD just won *27 countries*"},
-  {"style": "label", "at": "EU states", "dur": 2.4, "kicker": "EU vote", "text": "Backed on *Tuesday*"},
-  {"style": "label", "at": "and none", "dur": 2.0, "kicker": "Votes against", "text": "*Zero*"},
-  {"style": "label", "at": "But Tesla", "dur": 1.8, "kicker": "The catch", "text": "Tesla gave *something up*"},
-  {"style": "label", "at": "In Europe", "dur": 2.4, "kicker": "In Europe", "text": "No more *Full Self-Driving*"},
-  {"style": "label", "at": "It's Tesla Assisted", "dur": 2.0, "kicker": "New name", "text": "Tesla *Assisted Driving*"},
-  {"style": "label", "at": "Final sign-off", "dur": 2.2, "kicker": "Rollout", "text": "Final sign-off in *January*"},
-  {"style": "label", "at": "In the Netherlands", "dur": 2.6, "kicker": "Netherlands price", "text": "*€99* a month"}
+  {
+   "style": "hook",
+   "until": "twenty-seven countries",
+   "kicker": "Tech · Tesla",
+   "text": "Tesla FSD wins a *27-country* vote"
+  },
+  {
+   "style": "label",
+   "at": "EU states",
+   "dur": 2.4,
+   "kicker": "EU vote",
+   "text": "Backed on *Tuesday*"
+  },
+  {
+   "style": "label",
+   "at": "and none",
+   "dur": 2.0,
+   "kicker": "Votes against",
+   "text": "*Zero*"
+  },
+  {
+   "style": "label",
+   "at": "But Tesla",
+   "dur": 1.8,
+   "kicker": "The catch",
+   "text": "Tesla gave *something up*"
+  },
+  {
+   "style": "label",
+   "at": "In Europe",
+   "dur": 2.4,
+   "kicker": "In Europe",
+   "text": "Can't be called *Full Self-Driving*"
+  },
+  {
+   "style": "label",
+   "at": "It's now Tesla",
+   "dur": 2.0,
+   "kicker": "New name",
+   "text": "Tesla *Assisted Driving*"
+  },
+  {
+   "style": "label",
+   "at": "Final sign-off",
+   "dur": 2.2,
+   "kicker": "Rollout",
+   "text": "Final sign-off in *January*"
+  },
+  {
+   "style": "label",
+   "at": "In the Netherlands",
+   "dur": 2.6,
+   "kicker": "Netherlands price",
+   "text": "*€99* a month"
+  }
  ]
 }
