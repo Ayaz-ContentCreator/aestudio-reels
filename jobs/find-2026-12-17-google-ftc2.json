@@ -1,0 +1,13 @@
+{"id": "find-2026-12-17-google-ftc2", "find": [
+  {"commons": "Google logo building", "kind": "image", "limit": 10},
+  {"commons": "Google Search on smartphone", "kind": "image", "limit": 10},
+  {"commons": "Gemini app", "kind": "image", "limit": 10},
+  {"commons": "student laptop school", "kind": "image", "limit": 8},
+  {"commons": "Google Bay View", "kind": "image", "limit": 6},
+  {"probe": "https://videos.pexels.com/video-files/4251604/4251604-hd_1080_1920_30fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/5757795/5757795-hd_1080_1920_30fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/6700011/6700011-hd_1080_1920_25fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/8799885/8799885-hd_1080_1920_30fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/5757798/5757798-hd_1080_1920_30fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/6831473/6831473-hd_1080_1920_25fps.mp4", "in": 0, "dur": 10, "sheet": true}
+]}
