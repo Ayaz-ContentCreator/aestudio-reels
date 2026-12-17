@@ -1,30 +1,171 @@
 {
  "id": "2026-12-17-google-ftc-kids",
- "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
  "script": "Google will pay one billion dollars over kids and A I. The F T C announced the record deal Wednesday, Fox Business reports. It says Google switched on Gemini for kids under thirteen without parents' consent. Google didn't admit wrongdoing. So what changes for your family? Parents get a switch to turn Gemini off. Soon, schools can pick Google Search with no A I answers. What age should kids start using A I? Tell us below.",
- "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
  "display": [
-  {"match": "one billion dollars", "text": "$1 billion", "em": true},
-  {"match": "F T C", "text": "FTC"},
-  {"match": "thirteen", "text": "13", "em": true},
-  {"match": "A I", "text": "AI"}
+  {
+   "match": "one billion dollars",
+   "text": "$1 billion",
+   "em": true
+  },
+  {
+   "match": "F T C",
+   "text": "FTC"
+  },
+  {
+   "match": "thirteen",
+   "text": "13",
+   "em": true
+  },
+  {
+   "match": "A I",
+   "text": "AI"
+  }
  ],
- "emphasis": ["record", "consent", "off", "Search"],
+ "emphasis": [
+  "record",
+  "consent",
+  "off",
+  "Search"
+ ],
  "scenes": [
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Gemini_Screenshot_%282026%29.png", "credit": "SCREENSHOT: Google / Wikimedia Commons", "fit": "fill", "focus": [0.6, 0.5], "zoom": [1.35, 1.15]},
-  {"type": "card", "card": "stat", "at": "The F T C announced", "kicker": "FTC settlement", "value": 1, "prefix": "$", "suffix": "B", "sub": "largest US kids' privacy settlement ever", "source": "Fox Business, Fortune"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Federal_Trade_Commission_Building_3.jpg", "fit": "fill", "focus": [0.5, 0.45], "zoom": [1.0, 1.1], "at": "It says Google"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Google_Search_screenshot_in_2026_%28EN%29.png", "credit": "SCREENSHOT: Google / Wikimedia Commons", "fit": "fill", "focus": [0.5, 0.4], "zoom": [1.1, 1.0], "at": "Google didn't admit"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "So what changes"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Google_Gemini_on_May_2025.png", "credit": "SCREENSHOT: Google / Wikimedia Commons", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.1, 1.0], "at": "Parents get"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Installing_Lubuntu_Linux_on_an_HP_Chromebook_model_14-ak050nr_%2861750%29.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "Soon, schools"},
-  {"type": "card", "card": "end", "at": "What age", "kicker": "Your take", "text": "What age should kids start using *AI?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "The F T C announced",
+   "kicker": "FTC settlement",
+   "value": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "sub": "largest US kids' privacy settlement ever",
+   "source": "Fox Business, Fortune"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Federal_Trade_Commission_Building_3.jpg",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "It says Google"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Google_Search_screenshot_in_2026_%28EN%29.png",
+   "credit": "SCREENSHOT: Google / Wikimedia Commons",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Google didn't admit"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Gemini_Screenshot_%282026%29.png",
+   "credit": "SCREENSHOT: Google / Wikimedia Commons",
+   "fit": "fill",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "zoom": [
+    1.3,
+    1.15
+   ],
+   "at": "So what changes"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4",
+   "in": 6.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Parents get"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Google_homepage_%28as_of_January_2024%29.jpg",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "at": "Soon, schools"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "What age",
+   "kicker": "Your take",
+   "text": "What age should kids start using *AI?*",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
  ],
  "titles": [
-  {"style": "hook", "until": "kids and A I", "kicker": "AI · Google", "text": "Google pays *$1 billion* over kids' AI"},
-  {"style": "label", "at": "It says Google", "dur": 3.0, "kicker": "FTC claim", "text": "Gemini on for kids *under 13*"},
-  {"style": "label", "at": "Google didn't admit", "dur": 1.8, "kicker": "Google", "text": "*No* admission of wrongdoing"},
-  {"style": "label", "at": "Parents get", "dur": 2.4, "kicker": "For parents", "text": "A switch to turn *Gemini off*"},
-  {"style": "label", "at": "Soon, schools", "dur": 3.0, "kicker": "For schools", "text": "Search with *no AI answers*"}
+  {
+   "style": "hook",
+   "until": "kids and A I",
+   "kicker": "AI · Google",
+   "text": "Google pays *$1 billion* over kids' AI"
+  },
+  {
+   "style": "label",
+   "at": "It says Google",
+   "dur": 3.0,
+   "kicker": "FTC claim",
+   "text": "Gemini on for kids *under 13*"
+  },
+  {
+   "style": "label",
+   "at": "Parents get",
+   "dur": 2.4,
+   "kicker": "For parents",
+   "text": "A switch to turn *Gemini off*"
+  },
+  {
+   "style": "label",
+   "at": "Soon, schools",
+   "dur": 3.0,
+   "kicker": "For schools",
+   "text": "Search with *no AI answers*"
+  }
  ]
 }
