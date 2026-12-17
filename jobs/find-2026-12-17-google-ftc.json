@@ -1,0 +1,8 @@
+{"id": "find-2026-12-17-google-ftc", "find": [
+  {"probe": "https://www.foxbusiness.com/video/6409819415112", "in": 0, "sheet": true},
+  {"commons": "Google Gemini", "kind": "image", "limit": 12},
+  {"commons": "Chromebook classroom", "kind": "image", "limit": 8},
+  {"commons": "Google Search smartphone", "kind": "image", "limit": 8},
+  {"commons": "Googleplex", "kind": "image", "limit": 8},
+  {"commons": "Federal Trade Commission building", "kind": "image", "limit": 6}
+]}
