@@ -1,0 +1,10 @@
+{"id":"find-2026-12-18-iphone-pin","find":[
+{"probe":"https://www.cnbc.com/video/2023/12/13/apple-introduces-new-iphone-security-mode-to-protect-against-stolen-passcodes.html","in":0,"sheet":true},
+{"probe":"https://www.cnbc.com/video/2026/12/17/testing-openais-skydive.html","in":0,"sheet":true},
+{"commons":"iPhone passcode","kind":"image"},
+{"commons":"iPhone lock screen","kind":"image"},
+{"commons":"typing on iPhone","kind":"video"},
+{"commons":"smartphone thumb typing","kind":"image"},
+{"commons":"MacBook webcam camera","kind":"image"},
+{"commons":"Face ID iPhone","kind":"image"},
+{"commons":"OpenAI ChatGPT phone","kind":"image"}]}
