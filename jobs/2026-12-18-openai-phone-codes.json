@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-18-openai-phone-codes",
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "An OpenAI model guessed phone passcodes without seeing the screen. A startup filmed thumbs with a laptop webcam, Tom's Hardware reports. Its top ten guesses held the right code in four of five clips. But when The Verge tried, the guesses were close to random. So what protects you? Use six digits, not four, or Face I D. Apple says four wrong tries lock an iPhone for one minute. How do you unlock your phone: code or face? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "six digits",
+   "text": "6 digits",
+   "em": true
+  },
+  {
+   "match": "Face I D",
+   "text": "Face ID",
+   "em": true
+  },
+  {
+   "match": "one minute",
+   "text": "1 minute",
+   "em": true
+  }
+ ],
+ "emphasis": [
+  "webcam",
+  "random"
+ ],
+ "scenes": [
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/8275082/8275082-hd_1080_2048_25fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.3,
+    1.15
+   ]
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/946147/946147-hd_1920_1080_30fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "A startup filmed"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/8255948/8255948-hd_2048_1080_24fps.mp4",
+   "in": 2.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.6,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "laptop webcam"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "Its top ten",
+   "kicker": "The test",
+   "value": 4,
+   "suffix": " of 5",
+   "sub": "clips where its top 10 guesses held the right code",
+   "source": "Tom's Hardware"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "But when The Verge"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4",
+   "in": 3.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.6,
+   "zoom": [
+    1.35,
+    1.45
+   ],
+   "at": "So what protects"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/5520099/5520099-hd_1080_1920_30fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.2,
+    1.3
+   ],
+   "at": "Face I D"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/9902439/9902439-hd_2048_1080_25fps.mp4",
+   "in": 2.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Apple says"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "How do you unlock",
+   "kicker": "Your take",
+   "text": "How do you unlock your phone: *code or face?*",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
+ ],
+ "titles": [
+  {
+   "style": "hook",
+   "until": "seeing the screen",
+   "kicker": "AI · OpenAI",
+   "text": "AI guessed phone codes with the *screen hidden*"
+  },
+  {
+   "style": "label",
+   "at": "A startup filmed",
+   "dur": 3.0,
+   "kicker": "How it worked",
+   "text": "Screen *fully hidden*"
+  },
+  {
+   "style": "label",
+   "at": "But when The Verge",
+   "dur": 2.8,
+   "kicker": "Second test",
+   "text": "The Verge got *near-random* guesses"
+  },
+  {
+   "style": "label",
+   "at": "So what protects",
+   "dur": 2.6,
+   "kicker": "Stay safe",
+   "text": "*6 digits* beat 4"
+  },
+  {
+   "style": "label",
+   "at": "Apple says",
+   "dur": 2.8,
+   "kicker": "iPhone",
+   "text": "4 wrong tries = *1-minute* lock"
+  }
+ ]
+}
