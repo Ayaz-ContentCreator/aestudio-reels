@@ -5,7 +5,7 @@
   "voice": "af_bella",
   "speed": 1.05
  },
- "script": "A Tesla robotaxi crashed with nobody inside. It's a Cybercab, with no steering wheel and no pedals. It hit a barrier near Austin, Texas on Tuesday, TechCrunch reports. Police say it swerved to avoid a possible collision. No one was hurt. But here's what changed for riders. They say Tesla's robotaxis now avoid roads of forty-five miles an hour and up. US regulators are asking Tesla for details. Steering wheel or no steering wheel: which would you ride in? Tell us below.",
+ "script": "A Tesla robotaxi crashed with nobody inside. It's a Cybercab, with no steering wheel and no pedals. It hit a barrier near Austin, Texas on Tuesday, TechCrunch reports. Police say it swerved to avoid a possible collision. No one was hurt. But here's what changed. Riders say the robotaxis now avoid roads of forty-five miles an hour and up. US regulators are asking Tesla for details. Steering wheel or no wheel: which would you ride in? Tell us below.",
  "music": {
   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
   "gain_db": -13
@@ -26,17 +26,18 @@
  "scenes": [
   {
    "type": "photo",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tesla_Cybercab_in_Miami_-_2026.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tesla_Cybercab_at_Santana_Row_interior_dllu.jpg",
    "zoom": [
     1.0,
     1.1
    ],
    "fit": "fill",
-   "focus": 0.5
+   "focus": 0.5,
+   "allow_sa": true
   },
   {
    "type": "photo",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tesla_Cybercab_at_Santana_Row_interior_dllu.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tesla_Cybercab_Auto_Zuerich_2026_IMG_9165.jpg",
    "zoom": [
     1.0,
     1.1
@@ -81,36 +82,33 @@
    "at": "No one was hurt"
   },
   {
-   "type": "photo",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/CybercabSTHLM2406.jpg",
-   "zoom": [
-    1.0,
-    1.1
-   ],
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/5915075/5915075-hd_1920_1080_30fps.mp4",
+   "in": 10.2,
+   "credit": "STOCK VIDEO: Pexels",
    "fit": "fill",
-   "focus": 0.5,
+   "focus": 0.4,
    "at": "But here's what"
   },
   {
    "type": "card",
    "card": "stat",
-   "at": "They say",
+   "at": "Riders say",
    "kicker": "Now avoided",
    "value": 45,
    "suffix": "+ mph",
    "sub": "roads Tesla's robotaxis now avoid, riders say",
-   "source": "Not a Tesla App, Electrek"
+   "source": "Not a Tesla App, Seoul Economic Daily"
   },
   {
    "type": "photo",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tesla_Cybercab_Auto_Zuerich_2026_IMG_9165.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tesla_Cybercab_in_Miami_-_2026.jpg",
    "zoom": [
     1.0,
     1.1
    ],
    "fit": "fill",
    "focus": 0.5,
-   "allow_sa": true,
    "at": "US regulators"
   },
   {
@@ -118,7 +116,7 @@
    "card": "end",
    "at": "Steering wheel or",
    "kicker": "Your take",
-   "text": "*Steering wheel* or no steering wheel?",
+   "text": "*Steering wheel* or no wheel?",
    "cta": "Tell us below ↓",
    "follow": "Follow for daily AI & tech news"
   }
@@ -142,7 +140,7 @@
    "at": "It hit a barrier",
    "dur": 2.8,
    "kicker": "Round Rock, Texas",
-   "text": "Crashed *Tuesday*, Dec 15"
+   "text": "Crashed on *Tuesday*"
   },
   {
    "style": "label",
