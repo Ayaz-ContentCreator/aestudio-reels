@@ -37,18 +37,6 @@
  "scenes": [
   {
    "type": "video",
-   "src": "https://videos.pexels.com/video-files/14377165/14377165-hd_1920_1080_30fps.mp4",
-   "in": 13.9,
-   "credit": "STOCK VIDEO: Pexels",
-   "fit": "fill",
-   "focus": 0.49,
-   "zoom": [
-    1.0,
-    1.05
-   ]
-  },
-  {
-   "type": "video",
    "src": "https://videos.pexels.com/video-files/7408003/7408003-hd_1920_1080_25fps.mp4",
    "in": 0.5,
    "credit": "STOCK VIDEO: Pexels",
@@ -57,8 +45,7 @@
    "zoom": [
     1.0,
     1.1
-   ],
-   "at": "two billion"
+   ]
   },
   {
    "type": "photo",
@@ -137,8 +124,21 @@
   },
   {
    "type": "video",
+   "src": "https://videos.pexels.com/video-files/14377165/14377165-hd_1920_1080_30fps.mp4",
+   "in": 13.85,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.49,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "at": "Your US feed"
+  },
+  {
+   "type": "video",
    "src": "https://videos.pexels.com/video-files/38667506/16424586_3840_2160_25fps.mp4",
-   "in": 4.0,
+   "in": 9.5,
    "credit": "STOCK VIDEO: Pexels",
    "fit": "fill",
    "focus": 0.57,
@@ -146,7 +146,7 @@
     1.0,
     1.1
    ],
-   "at": "Your US feed"
+   "at": "Not covered"
   },
   {
    "type": "card",
@@ -168,16 +168,30 @@
   {
    "style": "label",
    "at": "The European Commission",
-   "dur": 3.2,
+   "dur": 2.8,
+   "kicker": "EU digital law",
+   "text": "*Record* fine"
+  },
+  {
+   "style": "label",
+   "at": "like a slot",
+   "dur": 2.8,
    "kicker": "EU regulators",
    "text": "“Like a *slot machine*”"
   },
   {
    "style": "label",
    "at": "So Europe wants",
-   "dur": 3.8,
+   "dur": 2.8,
    "kicker": "The order",
    "text": "End *infinite scroll*"
+  },
+  {
+   "style": "label",
+   "at": "and no minors",
+   "dur": 2.8,
+   "kicker": "Also ordered",
+   "text": "Real *screen-time breaks*"
   },
   {
    "style": "label",
@@ -188,10 +202,352 @@
   },
   {
    "style": "label",
-   "at": "Your US feed",
+   "at": "Not covered",
    "dur": 2.4,
    "kicker": "In the US",
    "text": "*No change* ordered"
+  }
+ ],
+ "words": [
+  {
+   "text": "TikTok",
+   "start": 0.05,
+   "end": 0.443
+  },
+  {
+   "text": "was",
+   "start": 0.443,
+   "end": 0.651
+  },
+  {
+   "text": "just",
+   "start": 0.651,
+   "end": 0.905
+  },
+  {
+   "text": "fined",
+   "start": 0.905,
+   "end": 1.206
+  },
+  {
+   "text": "two",
+   "start": 1.206,
+   "end": 1.414
+  },
+  {
+   "text": "billion",
+   "start": 1.414,
+   "end": 1.807
+  },
+  {
+   "text": "dollars",
+   "start": 1.807,
+   "end": 2.2
+  },
+  {
+   "text": "for",
+   "start": 2.2,
+   "end": 2.408
+  },
+  {
+   "text": "addictive",
+   "start": 2.408,
+   "end": 2.893
+  },
+  {
+   "text": "design.",
+   "start": 2.893,
+   "end": 3.24
+  },
+  {
+   "text": "The",
+   "start": 3.77,
+   "end": 3.948
+  },
+  {
+   "text": "European",
+   "start": 3.948,
+   "end": 4.325
+  },
+  {
+   "text": "Commission",
+   "start": 4.325,
+   "end": 4.781
+  },
+  {
+   "text": "says",
+   "start": 4.781,
+   "end": 4.999
+  },
+  {
+   "text": "it's",
+   "start": 4.999,
+   "end": 5.218
+  },
+  {
+   "text": "like",
+   "start": 5.218,
+   "end": 5.436
+  },
+  {
+   "text": "a",
+   "start": 5.436,
+   "end": 5.535
+  },
+  {
+   "text": "slot",
+   "start": 5.535,
+   "end": 5.753
+  },
+  {
+   "text": "machine.",
+   "start": 5.753,
+   "end": 6.09
+  },
+  {
+   "text": "Fifteen",
+   "start": 6.6,
+   "end": 6.953
+  },
+  {
+   "text": "percent",
+   "start": 6.953,
+   "end": 7.306
+  },
+  {
+   "text": "of",
+   "start": 7.306,
+   "end": 7.451
+  },
+  {
+   "text": "minors",
+   "start": 7.451,
+   "end": 7.762
+  },
+  {
+   "text": "spend",
+   "start": 7.762,
+   "end": 8.032
+  },
+  {
+   "text": "over",
+   "start": 8.032,
+   "end": 8.261
+  },
+  {
+   "text": "four",
+   "start": 8.261,
+   "end": 8.489
+  },
+  {
+   "text": "hours",
+   "start": 8.489,
+   "end": 8.759
+  },
+  {
+   "text": "a",
+   "start": 8.759,
+   "end": 8.863
+  },
+  {
+   "text": "day",
+   "start": 8.863,
+   "end": 9.049
+  },
+  {
+   "text": "on",
+   "start": 9.049,
+   "end": 9.195
+  },
+  {
+   "text": "it.",
+   "start": 9.195,
+   "end": 9.34
+  },
+  {
+   "text": "So",
+   "start": 9.74,
+   "end": 9.911
+  },
+  {
+   "text": "Europe",
+   "start": 9.911,
+   "end": 10.277
+  },
+  {
+   "text": "wants",
+   "start": 10.277,
+   "end": 10.595
+  },
+  {
+   "text": "infinite",
+   "start": 10.595,
+   "end": 11.059
+  },
+  {
+   "text": "scroll",
+   "start": 11.059,
+   "end": 11.425
+  },
+  {
+   "text": "gone,",
+   "start": 11.425,
+   "end": 11.694
+  },
+  {
+   "text": "and",
+   "start": 11.694,
+   "end": 11.914
+  },
+  {
+   "text": "no",
+   "start": 11.914,
+   "end": 12.085
+  },
+  {
+   "text": "minors",
+   "start": 12.085,
+   "end": 12.451
+  },
+  {
+   "text": "at",
+   "start": 12.451,
+   "end": 12.622
+  },
+  {
+   "text": "night.",
+   "start": 12.622,
+   "end": 12.94
+  },
+  {
+   "text": "But",
+   "start": 13.4,
+   "end": 13.6
+  },
+  {
+   "text": "TikTok",
+   "start": 13.6,
+   "end": 13.976
+  },
+  {
+   "text": "calls",
+   "start": 13.976,
+   "end": 14.265
+  },
+  {
+   "text": "that",
+   "start": 14.265,
+   "end": 14.508
+  },
+  {
+   "text": "political",
+   "start": 14.508,
+   "end": 14.974
+  },
+  {
+   "text": "and",
+   "start": 14.974,
+   "end": 15.174
+  },
+  {
+   "text": "will",
+   "start": 15.174,
+   "end": 15.417
+  },
+  {
+   "text": "appeal.",
+   "start": 15.417,
+   "end": 15.75
+  },
+  {
+   "text": "Your",
+   "start": 16.22,
+   "end": 16.547
+  },
+  {
+   "text": "US",
+   "start": 16.547,
+   "end": 16.903
+  },
+  {
+   "text": "feed?",
+   "start": 16.903,
+   "end": 17.23
+  },
+  {
+   "text": "Not",
+   "start": 17.61,
+   "end": 17.811
+  },
+  {
+   "text": "covered",
+   "start": 17.811,
+   "end": 18.191
+  },
+  {
+   "text": "by",
+   "start": 18.191,
+   "end": 18.348
+  },
+  {
+   "text": "the",
+   "start": 18.348,
+   "end": 18.549
+  },
+  {
+   "text": "order.",
+   "start": 18.549,
+   "end": 18.84
+  },
+  {
+   "text": "Infinite",
+   "start": 19.27,
+   "end": 19.79
+  },
+  {
+   "text": "scroll:",
+   "start": 19.79,
+   "end": 20.2
+  },
+  {
+   "text": "keep",
+   "start": 20.44,
+   "end": 20.696
+  },
+  {
+   "text": "it",
+   "start": 20.696,
+   "end": 20.859
+  },
+  {
+   "text": "or",
+   "start": 20.859,
+   "end": 21.021
+  },
+  {
+   "text": "kill",
+   "start": 21.021,
+   "end": 21.277
+  },
+  {
+   "text": "it?",
+   "start": 21.277,
+   "end": 21.44
+  },
+  {
+   "text": "Tell",
+   "start": 21.84,
+   "end": 22.056
+  },
+  {
+   "text": "us",
+   "start": 22.056,
+   "end": 22.194
+  },
+  {
+   "text": "below.",
+   "start": 22.194,
+   "end": 22.45
   }
  ]
 }
