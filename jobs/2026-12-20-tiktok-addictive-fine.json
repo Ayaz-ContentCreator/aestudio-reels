@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-20-tiktok-addictive-fine",
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "TikTok was just fined two billion dollars for addictive design. The European Commission says it's like a slot machine. Fifteen percent of minors spend over four hours a day on it. So Europe wants infinite scroll gone, and no minors at night. But TikTok calls that political and will appeal. Your US feed? Not covered by the order. Infinite scroll: keep it or kill it? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "two billion dollars",
+   "text": "$2 billion",
+   "em": true
+  },
+  {
+   "match": "Fifteen percent",
+   "text": "15%",
+   "em": true
+  },
+  {
+   "match": "four hours",
+   "text": "4 hours",
+   "em": true
+  }
+ ],
+ "emphasis": [
+  "slot",
+  "infinite",
+  "night",
+  "political",
+  "appeal"
+ ],
+ "scenes": [
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/14377165/14377165-hd_1920_1080_30fps.mp4",
+   "in": 13.9,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.49,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/7408003/7408003-hd_1920_1080_25fps.mp4",
+   "in": 0.5,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.64,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "two billion"
+  },
+  {
+   "type": "photo",
+   "src": "https://images.pexels.com/photos/33401027/pexels-photo-33401027.jpeg?w=2400",
+   "credit": "STOCK PHOTO: Pexels",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "The European Commission"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/9807882/9807882-hd_1080_1920_25fps.mp4",
+   "in": 1.5,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "like a slot"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "Fifteen percent",
+   "kicker": "TikTok and minors",
+   "value": 15,
+   "suffix": "%",
+   "sub": "of minors spend over 4 hours a day on TikTok",
+   "source": "European Commission"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/38410501/16310025_2160_3840_25fps.mp4",
+   "in": 2.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.15,
+    1.25
+   ],
+   "at": "So Europe wants"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/7413263/7413263-hd_1920_1080_25fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.69,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "and no minors"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/TikTok_Headquarters.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "But TikTok"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/38667506/16424586_3840_2160_25fps.mp4",
+   "in": 4.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.57,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Your US feed"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Infinite scroll: keep",
+   "kicker": "Your take",
+   "text": "Infinite scroll: *keep it* or kill it?",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
+ ],
+ "titles": [
+  {
+   "style": "hook",
+   "until": "addictive design",
+   "kicker": "Tech · TikTok",
+   "text": "TikTok fined *$2 billion* for addictive design"
+  },
+  {
+   "style": "label",
+   "at": "The European Commission",
+   "dur": 3.2,
+   "kicker": "EU regulators",
+   "text": "“Like a *slot machine*”"
+  },
+  {
+   "style": "label",
+   "at": "So Europe wants",
+   "dur": 3.8,
+   "kicker": "The order",
+   "text": "End *infinite scroll*"
+  },
+  {
+   "style": "label",
+   "at": "But TikTok",
+   "dur": 2.8,
+   "kicker": "TikTok's reply",
+   "text": "“*Political* reasons”"
+  },
+  {
+   "style": "label",
+   "at": "Your US feed",
+   "dur": 2.4,
+   "kicker": "In the US",
+   "text": "*No change* ordered"
+  }
+ ]
+}
