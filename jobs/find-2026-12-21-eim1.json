@@ -1,0 +1,13 @@
+{"id": "find-2026-12-21-eim1", "find": [
+  {"commons": "OpenAI", "kind": "image"},
+  {"commons": "integrated circuit macro", "kind": "video"},
+  {"commons": "data center servers", "kind": "video"},
+  {"commons": "computer chip die", "kind": "image"},
+  {"commons": "OpenAI office", "kind": "image"},
+  {"probe": "https://videos.pexels.com/video-files/8255948/8255948-hd_2048_1080_24fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/9902439/9902439-hd_2048_1080_25fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/7560581/7560581-hd_1920_1080_25fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/10527947/10527947-hd_1920_1080_30fps.mp4", "in": 0, "dur": 10, "sheet": true},
+  {"probe": "https://videos.pexels.com/video-files/6963744/6963744-hd_1920_1080_25fps.mp4", "in": 0, "dur": 10, "sheet": true}
+]}
