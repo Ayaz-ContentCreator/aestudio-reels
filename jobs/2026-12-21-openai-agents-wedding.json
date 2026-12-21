@@ -57,13 +57,14 @@
   },
   {
    "type": "photo",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_024.png",
-   "credit": "Geekerwan / CC BY 3.0 / Wikimedia Commons",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Chip_layout_from_the_development_phase_of_the_Intel_4004_from_1971%2C_the_first_microprocessor_of_the_world_%28cropped_and_edited_image%29.jpg",
    "zoom": [
     1.0,
     1.1
    ],
-   "at": "Tens of agents"
+   "at": "Tens of agents",
+   "fit": "fill",
+   "focus": 0.5
   },
   {
    "type": "card",
