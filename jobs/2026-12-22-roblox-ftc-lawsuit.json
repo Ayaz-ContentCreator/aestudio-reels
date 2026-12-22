@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-22-roblox-ftc-lawsuit",
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "script": "If your kid plays Roblox, the F T C says its safety promises were empty. The F T C sued Roblox and its C E O on Monday. Utah and Pennsylvania joined. The claim: Roblox chat put kids and teens at risk. Parts of it, like voice chat, let kids share personal info without parental consent. Roblox calls the claims flawed. It already faces over two hundred lawsuits, Reuters reports. Your kid's Roblox chat: on or off? Tell us below.",
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "F T C",
+   "text": "FTC"
+  },
+  {
+   "match": "C E O",
+   "text": "CEO"
+  },
+  {
+   "match": "two hundred",
+   "text": "200",
+   "em": true
+  }
+ ],
+ "emphasis": [
+  "empty",
+  "risk",
+  "consent",
+  "flawed",
+  "lawsuits"
+ ],
+ "scenes": [
+  {
+   "type": "video",
+   "src": "https://www.pexels.com/download/video/11360639/",
+   "in": 2.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.42,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/TechCrunch_Disrupt_San_Francisco_2018_-_day_1_%2830633298878%29.jpg",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "The F T C sued"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Roblox_building_in_San_Mateo_CA_January_2026.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Utah and Pennsylvania"
+  },
+  {
+   "type": "video",
+   "src": "https://www.pexels.com/download/video/7047798/",
+   "in": 2.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "The claim"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Parts of it"
+  },
+  {
+   "type": "video",
+   "src": "https://www.pexels.com/download/video/6147794/",
+   "in": 3.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Roblox calls"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "It already faces",
+   "kicker": "US lawsuits",
+   "value": 200,
+   "suffix": "+",
+   "sub": "already filed against Roblox",
+   "source": "Reuters"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Your kid's Roblox",
+   "kicker": "Your take",
+   "text": "Your kid's Roblox chat: *on* or off?",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
+ ],
+ "titles": [
+  {
+   "style": "hook",
+   "until": "were empty",
+   "kicker": "Tech · Roblox",
+   "text": "Roblox's safety promises were *empty*, FTC says"
+  },
+  {
+   "style": "label",
+   "at": "The F T C sued",
+   "dur": 2.8,
+   "kicker": "Sued Monday",
+   "text": "Roblox + CEO *David Baszucki*"
+  },
+  {
+   "style": "label",
+   "at": "Utah and Pennsylvania",
+   "dur": 2.0,
+   "kicker": "Also suing",
+   "text": "Utah and *Pennsylvania*"
+  },
+  {
+   "style": "label",
+   "at": "The claim",
+   "dur": 2.6,
+   "kicker": "The claim",
+   "text": "Chat put *kids at risk*"
+  },
+  {
+   "style": "label",
+   "at": "Parts of it",
+   "dur": 2.8,
+   "kicker": "Voice chat",
+   "text": "*No parental consent*"
+  },
+  {
+   "style": "label",
+   "at": "Roblox calls",
+   "dur": 2.0,
+   "kicker": "Roblox says",
+   "text": "The claims are *flawed*"
+  }
+ ]
+}
