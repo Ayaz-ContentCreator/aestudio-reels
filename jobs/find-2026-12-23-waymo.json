@@ -1,0 +1,11 @@
+{
+ "id": "find-2026-12-23-waymo",
+ "find": [
+  {"probe": "https://www.nbcnews.com/news/amp-video/mmvo254186565981", "in": 0, "sheet": true},
+  {"probe": "https://www.nbcnews.com/news/amp-video/mmvo253566021540", "in": 0, "sheet": true},
+  {"commons": "Waymo", "kind": "video"},
+  {"commons": "Waymo Jaguar I-Pace", "kind": "image"},
+  {"commons": "Waymo driverless", "kind": "image"},
+  {"probe": "https://www.pexels.com/download/video/30311009/", "dur": 12, "sheet": true}
+ ]
+}
