@@ -1,0 +1,13 @@
+{
+ "id": "find-2026-12-23-waymo2",
+ "find": [
+  {"commons": "Waymo vehicle", "kind": "image"},
+  {"commons": "Waymo San Francisco", "kind": "image"},
+  {"commons": "Waymo Phoenix", "kind": "image"},
+  {"commons": "Waymo One", "kind": "image"},
+  {"commons": "Waymo Zeekr", "kind": "image"},
+  {"commons": "Waymo car", "kind": "video"},
+  {"commons": "self-driving car", "kind": "video"},
+  {"commons": "robotaxi", "kind": "video"}
+ ]
+}
