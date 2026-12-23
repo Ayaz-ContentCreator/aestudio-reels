@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-23-waymo-925k-rides",
+ "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "script": "Waymo just gave over nine hundred twenty-five thousand rides in one week. With nobody driving. Waymo said Tuesday its fleet passed seven thousand cars, in fifteen U S cities. That's up from five at the start of the year. But are they safer than you? Waymo says its cars had eighty-four percent fewer injury crashes than human drivers. Robot or human driver: who do you trust more? Tell us below.",
+ "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "display": [
+  {"match": "nine hundred twenty-five thousand", "text": "925,000", "em": true},
+  {"match": "seven thousand", "text": "7,000"},
+  {"match": "fifteen", "text": "15"},
+  {"match": "U S", "text": "US"},
+  {"match": "five", "text": "5"},
+  {"match": "eighty-four percent", "text": "84%", "em": true}
+ ],
+ "emphasis": ["nobody", "safer", "fewer", "trust"],
+ "scenes": [
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1]},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Waymo_Jaguar_I-Pace_in_San_Francisco_January_2026.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "With nobody driving"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Waymo_robotaxis%2C_San_Francisco.jpg", "allow_sa": true, "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "in fifteen"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Waymo_Jaguar_I-Pace_-_Side_Sensor_Closeup.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "But are they"},
+  {"type": "card", "card": "stat", "at": "Waymo says its", "kicker": "Injury crashes", "value": 84, "suffix": "%", "sub": "fewer than human drivers", "source": "Waymo, through Sept 2026"},
+  {"type": "card", "card": "end", "at": "Robot or human", "kicker": "Your take", "text": "Robot or human driver: who do you *trust* more?", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+ ],
+ "titles": [
+  {"style": "hook", "until": "in one week", "kicker": "Tech · Waymo", "text": "*925,000* robotaxi rides in one week"},
+  {"style": "label", "at": "Waymo said Tuesday", "dur": 2.6, "kicker": "Waymo said Tuesday", "text": "*7,000+* driverless cars"},
+  {"style": "label", "at": "in fifteen", "dur": 2.8, "kicker": "15 US cities", "text": "Up from *5* this year"},
+  {"style": "label", "at": "But are they", "dur": 2.0, "kicker": "The big question", "text": "Safer than *you?*"}
+ ]
+}
