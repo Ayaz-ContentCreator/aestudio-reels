@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-25-meta-glasses-dutch-ban",
+ "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "script": "Meta's A I camera glasses just got pulled off sale. A Dutch court ordered it Thursday, Reuters reports. Judges said people can be filmed without noticing. Meta says that's wrong and plans to appeal. Here's what it means for you. Sales stop in the Netherlands now, but owners can keep theirs. And from mid-January, ignoring it costs one hundred thousand euros a day. Smart glasses in public: cool or creepy? Tell us below.",
+ "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "display": [
+  {"match": "A I", "text": "AI"},
+  {"match": "one hundred thousand euros", "text": "€100,000", "em": true}
+ ],
+ "emphasis": ["pulled", "filmed", "appeal", "keep", "creepy"],
+ "scenes": [
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg", "allow_sa": true, "fit": "fill", "focus": [0.14, 0.55], "zoom": [1.05, 1.18]},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Brickell_Ray_Ban_Meta_Wayfarer_Smart_Glasses_-_Colorful_facade.jpg", "allow_sa": true, "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "A Dutch court"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Ray_Ban_Meta_at_the_2025_Bild_Expo_Presented_by_B%26H_Photo.jpg", "allow_sa": true, "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "Judges said"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg", "allow_sa": true, "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "Meta says that's"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ray-Ban_Stories%2C_Feedback_LED%2C_and_Case.jpg", "allow_sa": true, "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "Here's what it"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg", "allow_sa": true, "fit": "fill", "focus": [0.8, 0.5], "zoom": [1.0, 1.1], "at": "Sales stop"},
+  {"type": "card", "card": "stat", "at": "And from mid-January", "kicker": "From Jan 18", "value": 100000, "prefix": "€", "suffix": "/day", "sub": "penalty if Meta ignores the order, capped at €10M", "source": "Amsterdam District Court"},
+  {"type": "card", "card": "end", "at": "Smart glasses in", "kicker": "Your take", "text": "Smart glasses in public: cool or *creepy?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+ ],
+ "titles": [
+  {"style": "hook", "until": "pulled off sale", "kicker": "AI · Meta", "text": "Meta's AI glasses *pulled off sale*"},
+  {"style": "label", "at": "A Dutch court", "dur": 2.6, "kicker": "Amsterdam court", "text": "Ruled on *Christmas Eve*"},
+  {"style": "label", "at": "Judges said", "dur": 2.6, "kicker": "The reason", "text": "People filmed *without noticing*"},
+  {"style": "label", "at": "Meta says that's", "dur": 2.6, "kicker": "Meta", "text": "Plans to *appeal*"},
+  {"style": "label", "at": "Sales stop", "dur": 3.0, "kicker": "Netherlands", "text": "Owners can *keep* theirs"}
+ ]
+}
