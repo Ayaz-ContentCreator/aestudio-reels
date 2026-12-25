@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-25-meta-glasses-dutch-ban",
+ "results": {
+  "instagram": {
+   "status": "published",
+   "id": "18169903204493287",
+   "url": "https://www.instagram.com/reel/DhYoskRNcAs/",
+   "at": "2026-12-25T20:28:43+00:00",
+   "attempts": 1
+  },
+  "facebook": {
+   "status": "published",
+   "id": "1507460918008623",
+   "url": "https://www.facebook.com/reel/1507460918008623",
+   "at": "2026-12-25T20:29:13+00:00",
+   "attempts": 1
+  },
+  "youtube": {
+   "status": "skipped",
+   "reason": "YT_* secrets not set",
+   "at": "2026-12-25T20:29:13+00:00",
+   "attempts": 1
+  }
+ }
+}
