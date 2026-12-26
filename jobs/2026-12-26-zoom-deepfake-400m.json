@@ -1,30 +1,173 @@
 {
  "id": "2026-12-26-zoom-deepfake-400m",
- "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
  "script": "Fake Zoom calls helped hackers steal four hundred million dollars. The F B I blames North Korea. They hijack a friend's account and invite you to a call. The face looks real, but the sound fails. So you install an update. It's malware. The Wall Street Journal says the crew used Gemini and Chat G P T. The red flag: a call that asks you to install something. Which app do you take calls on? Tell us below.",
- "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
  "display": [
-  {"match": "four hundred million dollars", "text": "$400 million", "em": true},
-  {"match": "F B I", "text": "FBI"},
-  {"match": "Chat G P T", "text": "ChatGPT"}
+  {
+   "match": "four hundred million dollars",
+   "text": "$400 million",
+   "em": true
+  },
+  {
+   "match": "F B I",
+   "text": "FBI"
+  },
+  {
+   "match": "Chat G P T",
+   "text": "ChatGPT"
+  }
  ],
- "emphasis": ["Zoom", "hijack", "malware", "Gemini", "install"],
+ "emphasis": [
+  "Zoom",
+  "hijack",
+  "malware",
+  "Gemini",
+  "install"
+ ],
  "scenes": [
-  {"type": "video", "src": "https://videos.pexels.com/video-files/5377682/5377682-hd_1920_1080_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": 0.4, "zoom": [1.0, 1.1]},
-  {"type": "card", "card": "stat", "at": "The F B I", "kicker": "FBI · North Korea", "value": 400, "prefix": "$", "suffix": "M", "sub": "in crypto stolen over 18 months", "source": "FBI / Justice Department"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "They hijack"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/DigiDoug_DeepFake_at_TED2019.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "The face looks"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/8255948/8255948-hd_2048_1080_24fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "So you install"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "The Wall Street"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/10527947/10527947-hd_1920_1080_30fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "The red flag"},
-  {"type": "card", "card": "end", "at": "Which app", "kicker": "Your take", "text": "Which app do you take *calls* on?", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/5377682/5377682-hd_1920_1080_25fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.4,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "The F B I",
+   "kicker": "FBI · North Korea",
+   "value": 400,
+   "prefix": "$",
+   "suffix": "M",
+   "sub": "in crypto stolen over 18 months",
+   "source": "FBI / Justice Department"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "They hijack"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/946147/946147-hd_1920_1080_30fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "The face looks"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/8255948/8255948-hd_2048_1080_24fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "So you install"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Person_holding_the_OpenAI_icon.jpg",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "The Wall Street"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/10527947/10527947-hd_1920_1080_30fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "The red flag"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Which app",
+   "kicker": "Your take",
+   "text": "Which app do you take *calls* on?",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
  ],
  "titles": [
-  {"style": "hook", "until": "million dollars", "kicker": "AI · Zoom scam", "text": "Fake Zoom calls stole *$400 million*"},
-  {"style": "label", "at": "They hijack", "dur": 2.8, "kicker": "Step 1", "text": "A friend's account, *hijacked*"},
-  {"style": "label", "at": "The face looks", "dur": 2.6, "kicker": "Step 2", "text": "Real face, *no sound*"},
-  {"style": "label", "at": "So you install", "dur": 2.6, "kicker": "Step 3", "text": "The “update” is *malware*"},
-  {"style": "label", "at": "The Wall Street", "dur": 3.0, "kicker": "WSJ · Dec 25", "text": "Used *Gemini* and ChatGPT"},
-  {"style": "label", "at": "The red flag", "dur": 2.8, "kicker": "Red flag", "text": "A call asks you to *install*"}
+  {
+   "style": "hook",
+   "until": "million dollars",
+   "kicker": "AI · Zoom scam",
+   "text": "Fake Zoom calls stole *$400 million*"
+  },
+  {
+   "style": "label",
+   "at": "They hijack",
+   "dur": 2.8,
+   "kicker": "Step 1",
+   "text": "A friend's account, *hijacked*"
+  },
+  {
+   "style": "label",
+   "at": "The face looks",
+   "dur": 2.6,
+   "kicker": "Step 2",
+   "text": "Real face, *no sound*"
+  },
+  {
+   "style": "label",
+   "at": "So you install",
+   "dur": 2.6,
+   "kicker": "Step 3",
+   "text": "The “update” is *malware*"
+  },
+  {
+   "style": "label",
+   "at": "The Wall Street",
+   "dur": 3.0,
+   "kicker": "WSJ · Dec 25",
+   "text": "Used *Gemini* and ChatGPT"
+  },
+  {
+   "style": "label",
+   "at": "The red flag",
+   "dur": 2.8,
+   "kicker": "Red flag",
+   "text": "A call asks you to *install*"
+  }
  ]
 }
