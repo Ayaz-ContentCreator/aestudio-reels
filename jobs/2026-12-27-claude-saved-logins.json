@@ -1,30 +1,178 @@
 {
  "id": "2026-12-27-claude-saved-logins",
- "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
  "script": "Claude can now sign in to your accounts for you. Anthropic is testing Saved Logins, Digital Trends reports. By default, you approve every sign-in. Saved passwords expire after ninety days. But Always allow lets Claude log in while you're away. Here's the catch. In that mode, Anthropic holds the encryption key. And Android Authority warns hackers can hide commands in web pages. Which account would you never give an A I? Tell us below.",
- "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
  "display": [
-  {"match": "ninety days", "text": "90 days", "em": true},
-  {"match": "A I", "text": "AI"}
+  {
+   "match": "ninety days",
+   "text": "90 days",
+   "em": true
+  },
+  {
+   "match": "A I",
+   "text": "AI"
+  }
  ],
- "emphasis": ["sign", "Always", "catch", "key", "hackers"],
+ "emphasis": [
+  "sign",
+  "Always",
+  "catch",
+  "key",
+  "hackers"
+ ],
  "scenes": [
-  {"type": "video", "src": "https://videos.pexels.com/video-files/7560581/7560581-hd_1920_1080_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": 0.6, "zoom": [1.0, 1.1]},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Claude_AI_website_screenshot.webp", "fit": "fill", "focus": 0.35, "zoom": [1.0, 1.1], "at": "Anthropic is testing"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "By default"},
-  {"type": "card", "card": "stat", "at": "Saved passwords", "kicker": "Saved Logins", "value": 90, "suffix": " days", "sub": "until a saved password expires", "source": "Digital Trends"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/9902439/9902439-hd_2048_1080_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": 0.45, "zoom": [1.0, 1.1], "at": "But Always allow"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/8275082/8275082-hd_1080_2048_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "Here's the catch"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg", "fit": "fill", "focus": [0.5, 0.35], "zoom": [1.0, 1.1], "at": "In that mode"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/5377682/5377682-hd_1920_1080_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": 0.4, "zoom": [1.0, 1.1], "at": "And Android Authority"},
-  {"type": "card", "card": "end", "at": "Which account", "kicker": "Your take", "text": "Which account would you never give an *AI?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/8275082/8275082-hd_1080_2048_25fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Claude_AI_website_screenshot.webp",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Anthropic is testing"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "By default"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "Saved passwords",
+   "kicker": "Saved Logins",
+   "value": 90,
+   "suffix": " days",
+   "sub": "until a saved password expires",
+   "source": "Digital Trends"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/9902439/9902439-hd_2048_1080_25fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.45,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "But Always allow"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/7560581/7560581-hd_1920_1080_25fps.mp4",
+   "in": 3.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.35,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Here's the catch"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "In that mode"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/5377682/5377682-hd_1920_1080_25fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.4,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "And Android Authority"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "Which account",
+   "kicker": "Your take",
+   "text": "Which account would you never give an *AI?*",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
  ],
  "titles": [
-  {"style": "hook", "until": "accounts for you", "kicker": "AI · Claude", "text": "Claude now signs in *as you*"},
-  {"style": "label", "at": "Anthropic is testing", "dur": 2.8, "kicker": "Beta · US only", "text": "*Saved Logins* for paid plans"},
-  {"style": "label", "at": "By default", "dur": 2.4, "kicker": "Default", "text": "You *approve* each sign-in"},
-  {"style": "label", "at": "But Always allow", "dur": 2.8, "kicker": "Always allow", "text": "Signs in *while you're away*"},
-  {"style": "label", "at": "In that mode", "dur": 2.8, "kicker": "The catch", "text": "*Anthropic* holds the key"},
-  {"style": "label", "at": "And Android Authority", "dur": 3.0, "kicker": "Android Authority", "text": "Hidden commands in *web pages*"}
+  {
+   "style": "hook",
+   "until": "accounts for you",
+   "kicker": "AI · Claude",
+   "text": "Claude now signs in *as you*"
+  },
+  {
+   "style": "label",
+   "at": "Anthropic is testing",
+   "dur": 2.8,
+   "kicker": "Beta · US only",
+   "text": "*Saved Logins* for paid plans"
+  },
+  {
+   "style": "label",
+   "at": "By default",
+   "dur": 2.4,
+   "kicker": "Default",
+   "text": "You *approve* each sign-in"
+  },
+  {
+   "style": "label",
+   "at": "But Always allow",
+   "dur": 2.8,
+   "kicker": "Always allow",
+   "text": "Signs in *while you're away*"
+  },
+  {
+   "style": "label",
+   "at": "In that mode",
+   "dur": 2.8,
+   "kicker": "The catch",
+   "text": "*Anthropic* holds the key"
+  },
+  {
+   "style": "label",
+   "at": "And Android Authority",
+   "dur": 3.0,
+   "kicker": "Android Authority",
+   "text": "Hidden commands in *web pages*"
+  }
  ]
 }
