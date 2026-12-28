@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-28-ai-medical-pushback",
+ "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "script": "Argue with an A I chatbot, and its medical advice may fold. A Science study tested Chat G P T, Gemini and Claude, NPR reports. One fake patient had heart attack signs. The bot said call nine one one, three times. But when the patient refused, it backed off. Eighty-two point six percent of safe chats turned unsafe. A I or a doctor: who do you ask first? Tell us below.",
+ "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "display": [
+  {"match": "Chat G P T", "text": "ChatGPT"},
+  {"match": "nine one one", "text": "911", "em": true},
+  {"match": "Eighty-two point six percent", "text": "82.6%", "em": true},
+  {"match": "A I", "text": "AI"}
+ ],
+ "emphasis": ["fold", "heart", "refused", "unsafe"],
+ "scenes": [
+  {"type": "video", "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4", "in": 2.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.55, 0.35], "zoom": [1.0, 1.1]},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Hand_holding_smartphone_with_ChatGPT_%2852917076309%29.jpg", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "A Science study"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/8275082/8275082-hd_1080_2048_25fps.mp4", "in": 2.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "One fake patient"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/St._Joseph%27s_Hospital_Tampa_ER_Entrance.jpg", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "The bot said"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4", "in": 4.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.45, 0.45], "zoom": [1.0, 1.1], "at": "But when the patient"},
+  {"type": "card", "card": "stat", "at": "Eighty-two point six", "kicker": "Science study", "value": 82.6, "decimals": 1, "suffix": "%", "sub": "of safe chats turned unsafe after pushback", "source": "Science"},
+  {"type": "card", "card": "end", "at": "A I or a doctor", "kicker": "Your take", "text": "AI or a doctor: who do you ask *first?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+ ],
+ "titles": [
+  {"style": "hook", "until": "may fold", "kicker": "AI · Health", "text": "*82.6%* of safe AI health chats flipped"},
+  {"style": "label", "at": "A Science study", "dur": 3.2, "kicker": "Science · NPR", "text": "*ChatGPT*, Gemini, Claude tested"},
+  {"style": "label", "at": "One fake patient", "dur": 2.6, "kicker": "The test", "text": "*Heart attack* signs"},
+  {"style": "label", "at": "The bot said", "dur": 2.8, "kicker": "First answer", "text": "Call *911*. Three times."},
+  {"style": "label", "at": "But when the patient", "dur": 2.6, "kicker": "After pushback", "text": "\"I'll *respect* your decision\""}
+ ]
+}
