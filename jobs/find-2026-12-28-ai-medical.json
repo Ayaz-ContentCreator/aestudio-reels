@@ -1,0 +1,10 @@
+{"id": "find-2026-12-28-ai-medical", "find": [
+  {"commons": "ChatGPT smartphone", "kind": "image"},
+  {"commons": "Google Gemini chatbot", "kind": "image"},
+  {"commons": "emergency department hospital", "kind": "video"},
+  {"commons": "ambulance lights", "kind": "video"},
+  {"commons": "emergency room hospital", "kind": "image"},
+  {"commons": "stethoscope", "kind": "image"},
+  {"probe": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4", "in": 0, "sheet": true, "dur": 20},
+  {"probe": "https://videos.pexels.com/video-files/8275082/8275082-hd_1080_2048_25fps.mp4", "in": 0, "sheet": true, "dur": 20},
+  {"probe": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4", "in": 0, "sheet": true, "dur": 20}]}
