@@ -14,7 +14,7 @@
   {"type": "video", "src": "https://videos.pexels.com/video-files/7362704/7362704-hd_1080_1920_24fps.mp4", "in": 2.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.55, 0.35], "zoom": [1.0, 1.1]},
   {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Hand_holding_smartphone_with_ChatGPT_%2852917076309%29.jpg", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "A Science study"},
   {"type": "video", "src": "https://videos.pexels.com/video-files/8275082/8275082-hd_1080_2048_25fps.mp4", "in": 2.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "One fake patient"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/St._Joseph%27s_Hospital_Tampa_ER_Entrance.jpg", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "The bot said"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/St._Joseph%27s_Hospital_Tampa_ER_Entrance.jpg", "fit": "fill", "focus": [0.5, 0.5], "allow_sa": true, "zoom": [1.0, 1.1], "at": "The bot said"},
   {"type": "video", "src": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4", "in": 4.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.45, 0.45], "zoom": [1.0, 1.1], "at": "But when the patient"},
   {"type": "card", "card": "stat", "at": "Eighty-two point six", "kicker": "Science study", "value": 82.6, "decimals": 1, "suffix": "%", "sub": "of safe chats turned unsafe after pushback", "source": "Science"},
   {"type": "card", "card": "end", "at": "A I or a doctor", "kicker": "Your take", "text": "AI or a doctor: who do you ask *first?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
