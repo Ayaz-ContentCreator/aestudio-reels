@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-29-airpods-storage-bug",
+ "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "script": "AirPods Pro three can eat over one hundred thirty gigs of iPhone storage. Mac Rumors and Apple Insider report the bug. Your iPhone keeps downloading the same eighteen megabyte update. But your AirPods already have it, so they reject it. It all piles up in System Data. Here's the fix. Forget your AirPods in Bluetooth settings. Apple hasn't announced a fix yet. How full is your System Data? Tell us below.",
+ "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "display": [
+  {"match": "AirPods Pro three", "text": "AirPods Pro 3"},
+  {"match": "one hundred thirty gigs", "text": "130GB", "em": true},
+  {"match": "Mac Rumors", "text": "MacRumors"},
+  {"match": "Apple Insider", "text": "AppleInsider"},
+  {"match": "eighteen megabyte", "text": "18 MB", "em": true}
+ ],
+ "emphasis": ["storage", "reject", "piles", "Forget"],
+ "scenes": [
+  {"type": "video", "src": "https://videos.pexels.com/video-files/7710237/7710237-uhd_2732_1440_25fps.mp4", "in": 1.5, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.4, 0.55], "zoom": [1.0, 1.1]},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/9636767/9636767-uhd_2560_1440_24fps.mp4", "in": 15.5, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "one hundred thirty"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/8027440/8027440-uhd_2732_1440_25fps.mp4", "in": 2.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "Mac Rumors and"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/9636767/9636767-uhd_2560_1440_24fps.mp4", "in": 7.5, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "Your iPhone keeps"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/6857213/6857213-uhd_1440_2732_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "But your AirPods"},
+  {"type": "card", "card": "stat", "at": "It all piles", "kicker": "System Data", "value": 130, "suffix": "GB+", "sub": "of iPhone storage in reported cases", "source": "MacRumors, AppleInsider"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/8027440/8027440-uhd_2732_1440_25fps.mp4", "in": 8.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "Here's the fix"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/7710237/7710237-uhd_2732_1440_25fps.mp4", "in": 10.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": [0.4, 0.55], "zoom": [1.0, 1.1], "at": "Apple hasn't announced"},
+  {"type": "card", "card": "end", "at": "How full is", "kicker": "Your take", "text": "How full is your *System Data?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+ ],
+ "titles": [
+  {"style": "hook", "until": "of iPhone storage", "kicker": "Tech · Apple", "text": "AirPods eating *130GB+* of iPhone storage"},
+  {"style": "label", "at": "Mac Rumors and", "dur": 2.6, "kicker": "MacRumors · AppleInsider", "text": "The *AirPods Pro 3* bug"},
+  {"style": "label", "at": "Your iPhone keeps", "dur": 3.0, "kicker": "The loop", "text": "Same *18 MB* update, again"},
+  {"style": "label", "at": "But your AirPods", "dur": 3.0, "kicker": "Firmware 9B47", "text": "AirPods *reject* it"},
+  {"style": "label", "at": "Here's the fix", "dur": 3.2, "kicker": "The fix", "text": "Bluetooth › *Forget This Device*"},
+  {"style": "label", "at": "Apple hasn't announced", "dur": 2.3, "kicker": "Apple", "text": "No fix *announced* yet"}
+ ]
+}
