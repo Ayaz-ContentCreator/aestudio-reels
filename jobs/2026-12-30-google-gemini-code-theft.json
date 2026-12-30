@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-30-google-gemini-code-theft",
+ "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "script": "Hackers stole Google's Gemini four code at Christmas. Google told the S E C on Tuesday. The code came from two models, Hydrogen and Carbon. The attacker got in through an employee's credential. It hit a separate test system, and Google blocked them. So is your Gemini data safe? Google says there's no sign of access to user data. What do you use Gemini for? Tell us below.",
+ "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "display": [
+  {"match": "Gemini four", "text": "Gemini 4", "em": true},
+  {"match": "S E C", "text": "SEC"}
+ ],
+ "emphasis": ["stole", "credential", "blocked", "user"],
+ "scenes": [
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/CSS_code_on_a_screen_%28Unsplash%29.jpg", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.12]},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mountain_View_%28CA%2C_USA%29%2C_Charleston_Road%2C_Google-Schild_--_2022_--_2896.jpg", "allow_sa": true, "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "Google told the"},
+  {"type": "card", "card": "stat", "at": "The code came", "kicker": "Gemini 4", "value": 2, "suffix": " models", "sub": "Hydrogen and Carbon: code copied", "source": "Alphabet SEC filing"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/8255948/8255948-hd_2048_1080_24fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "The attacker got"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/CAMPUS_-_Military_Data_Center_%2852106762896%29.jpg", "credit": "Kecko / CC BY 2.0 / Wikimedia Commons", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "It hit a"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Gemini_Screenshot_%282026%29.png", "credit": "SCREENSHOT: Google / Wikimedia Commons", "fit": "fill", "focus": [0.6, 0.55], "zoom": [1.0, 1.1], "at": "So is your"},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "Google says there's"},
+  {"type": "card", "card": "end", "at": "What do you", "kicker": "Your take", "text": "What do you use *Gemini* for?", "cta": "Tell us below \u2193", "follow": "Follow for daily AI & tech news"}
+ ],
+ "titles": [
+  {"style": "hook", "until": "code at Christmas", "kicker": "AI \u00b7 Google", "text": "Hackers stole *Gemini 4* code"},
+  {"style": "label", "at": "Google told the", "dur": 2.6, "kicker": "Form 8-K \u00b7 Dec 29", "text": "Google *told the SEC*"},
+  {"style": "label", "at": "The attacker got", "dur": 2.8, "kicker": "The way in", "text": "An employee's *credential*"},
+  {"style": "label", "at": "It hit a", "dur": 3.0, "kicker": "Dec 24\u201325", "text": "Test system, *access blocked*"},
+  {"style": "label", "at": "So is your", "dur": 2.2, "kicker": "Your data", "text": "Is *Gemini* still safe?"},
+  {"style": "label", "at": "Google says there's", "dur": 3.0, "kicker": "Google says", "text": "No sign of *user data* access"}
+ ]
+}
