@@ -1,29 +1,518 @@
 {
  "id": "2026-12-30-google-gemini-code-theft",
- "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "voice": {
+  "tts": "kokoro",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
  "script": "Hackers stole Google's Gemini four code at Christmas. Google told the S E C on Tuesday. The code came from two models, Hydrogen and Carbon. The attacker got in through an employee's credential. It hit a separate test system, and Google blocked them. So is your Gemini data safe? Google says there's no sign of access to user data. What do you use Gemini for? Tell us below.",
- "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
- "display": [
-  {"match": "Gemini four", "text": "Gemini 4", "em": true},
-  {"match": "S E C", "text": "SEC"}
+ "words": [
+  {
+   "text": "Hackers",
+   "start": 0.02,
+   "end": 0.455
+  },
+  {
+   "text": "stole",
+   "start": 0.455,
+   "end": 0.788
+  },
+  {
+   "text": "Google's",
+   "start": 0.788,
+   "end": 1.275
+  },
+  {
+   "text": "Gemini",
+   "start": 1.275,
+   "end": 1.659
+  },
+  {
+   "text": "four",
+   "start": 1.659,
+   "end": 1.94
+  },
+  {
+   "text": "code",
+   "start": 1.94,
+   "end": 2.222
+  },
+  {
+   "text": "at",
+   "start": 2.222,
+   "end": 2.401
+  },
+  {
+   "text": "Christmas.",
+   "start": 2.401,
+   "end": 2.99
+  },
+  {
+   "text": "Google",
+   "start": 3.44,
+   "end": 3.833
+  },
+  {
+   "text": "told",
+   "start": 3.833,
+   "end": 4.121
+  },
+  {
+   "text": "the",
+   "start": 4.121,
+   "end": 4.356
+  },
+  {
+   "text": "S",
+   "start": 4.356,
+   "end": 4.487
+  },
+  {
+   "text": "E",
+   "start": 4.487,
+   "end": 4.618
+  },
+  {
+   "text": "C",
+   "start": 4.618,
+   "end": 4.749
+  },
+  {
+   "text": "on",
+   "start": 4.749,
+   "end": 4.932
+  },
+  {
+   "text": "Tuesday.",
+   "start": 4.932,
+   "end": 5.43
+  },
+  {
+   "text": "The",
+   "start": 5.92,
+   "end": 6.153
+  },
+  {
+   "text": "code",
+   "start": 6.153,
+   "end": 6.439
+  },
+  {
+   "text": "came",
+   "start": 6.439,
+   "end": 6.724
+  },
+  {
+   "text": "from",
+   "start": 6.724,
+   "end": 7.009
+  },
+  {
+   "text": "two",
+   "start": 7.009,
+   "end": 7.242
+  },
+  {
+   "text": "models,",
+   "start": 7.242,
+   "end": 7.683
+  },
+  {
+   "text": "Hydrogen",
+   "start": 7.683,
+   "end": 8.176
+  },
+  {
+   "text": "and",
+   "start": 8.176,
+   "end": 8.409
+  },
+  {
+   "text": "Carbon.",
+   "start": 8.409,
+   "end": 8.85
+  },
+  {
+   "text": "The",
+   "start": 9.35,
+   "end": 9.535
+  },
+  {
+   "text": "attacker",
+   "start": 9.535,
+   "end": 9.924
+  },
+  {
+   "text": "got",
+   "start": 9.924,
+   "end": 10.109
+  },
+  {
+   "text": "in",
+   "start": 10.109,
+   "end": 10.253
+  },
+  {
+   "text": "through",
+   "start": 10.253,
+   "end": 10.602
+  },
+  {
+   "text": "an",
+   "start": 10.602,
+   "end": 10.745
+  },
+  {
+   "text": "employee's",
+   "start": 10.745,
+   "end": 11.217
+  },
+  {
+   "text": "credential.",
+   "start": 11.217,
+   "end": 11.73
+  },
+  {
+   "text": "It",
+   "start": 12.17,
+   "end": 12.313
+  },
+  {
+   "text": "hit",
+   "start": 12.313,
+   "end": 12.498
+  },
+  {
+   "text": "a",
+   "start": 12.498,
+   "end": 12.6
+  },
+  {
+   "text": "separate",
+   "start": 12.6,
+   "end": 12.99
+  },
+  {
+   "text": "test",
+   "start": 12.99,
+   "end": 13.215
+  },
+  {
+   "text": "system,",
+   "start": 13.215,
+   "end": 13.563
+  },
+  {
+   "text": "and",
+   "start": 13.563,
+   "end": 13.748
+  },
+  {
+   "text": "Google",
+   "start": 13.748,
+   "end": 14.055
+  },
+  {
+   "text": "blocked",
+   "start": 14.055,
+   "end": 14.404
+  },
+  {
+   "text": "them.",
+   "start": 14.404,
+   "end": 14.67
+  },
+  {
+   "text": "So",
+   "start": 15.05,
+   "end": 15.227
+  },
+  {
+   "text": "is",
+   "start": 15.227,
+   "end": 15.404
+  },
+  {
+   "text": "your",
+   "start": 15.404,
+   "end": 15.683
+  },
+  {
+   "text": "Gemini",
+   "start": 15.683,
+   "end": 16.063
+  },
+  {
+   "text": "data",
+   "start": 16.063,
+   "end": 16.341
+  },
+  {
+   "text": "safe?",
+   "start": 16.341,
+   "end": 16.67
+  },
+  {
+   "text": "Google",
+   "start": 17.23,
+   "end": 17.579
+  },
+  {
+   "text": "says",
+   "start": 17.579,
+   "end": 17.834
+  },
+  {
+   "text": "there's",
+   "start": 17.834,
+   "end": 18.23
+  },
+  {
+   "text": "no",
+   "start": 18.23,
+   "end": 18.392
+  },
+  {
+   "text": "sign",
+   "start": 18.392,
+   "end": 18.648
+  },
+  {
+   "text": "of",
+   "start": 18.648,
+   "end": 18.811
+  },
+  {
+   "text": "access",
+   "start": 18.811,
+   "end": 19.159
+  },
+  {
+   "text": "to",
+   "start": 19.159,
+   "end": 19.322
+  },
+  {
+   "text": "user",
+   "start": 19.322,
+   "end": 19.578
+  },
+  {
+   "text": "data.",
+   "start": 19.578,
+   "end": 19.88
+  },
+  {
+   "text": "What",
+   "start": 20.25,
+   "end": 20.484
+  },
+  {
+   "text": "do",
+   "start": 20.484,
+   "end": 20.633
+  },
+  {
+   "text": "you",
+   "start": 20.633,
+   "end": 20.825
+  },
+  {
+   "text": "use",
+   "start": 20.825,
+   "end": 21.016
+  },
+  {
+   "text": "Gemini",
+   "start": 21.016,
+   "end": 21.336
+  },
+  {
+   "text": "for?",
+   "start": 21.336,
+   "end": 21.57
+  },
+  {
+   "text": "Tell",
+   "start": 21.92,
+   "end": 22.13
+  },
+  {
+   "text": "us",
+   "start": 22.13,
+   "end": 22.264
+  },
+  {
+   "text": "below.",
+   "start": 22.264,
+   "end": 22.55
+  }
  ],
- "emphasis": ["stole", "credential", "blocked", "user"],
+ "music": {
+  "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav",
+  "gain_db": -13
+ },
+ "display": [
+  {
+   "match": "Gemini four",
+   "text": "Gemini 4",
+   "em": true
+  },
+  {
+   "match": "S E C",
+   "text": "SEC"
+  }
+ ],
+ "emphasis": [
+  "stole",
+  "credential",
+  "blocked",
+  "user"
+ ],
  "scenes": [
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/CSS_code_on_a_screen_%28Unsplash%29.jpg", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.12]},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mountain_View_%28CA%2C_USA%29%2C_Charleston_Road%2C_Google-Schild_--_2022_--_2896.jpg", "allow_sa": true, "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "Google told the"},
-  {"type": "card", "card": "stat", "at": "The code came", "kicker": "Gemini 4", "value": 2, "suffix": " models", "sub": "Hydrogen and Carbon: code copied", "source": "Alphabet SEC filing"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/8255948/8255948-hd_2048_1080_24fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "fit": "fill", "focus": 0.5, "zoom": [1.0, 1.1], "at": "The attacker got"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/CAMPUS_-_Military_Data_Center_%2852106762896%29.jpg", "credit": "Kecko / CC BY 2.0 / Wikimedia Commons", "fit": "fill", "focus": [0.5, 0.5], "zoom": [1.0, 1.1], "at": "It hit a"},
-  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Gemini_Screenshot_%282026%29.png", "credit": "SCREENSHOT: Google / Wikimedia Commons", "fit": "fill", "focus": [0.6, 0.55], "zoom": [1.0, 1.1], "at": "So is your"},
-  {"type": "video", "src": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "Google says there's"},
-  {"type": "card", "card": "end", "at": "What do you", "kicker": "Your take", "text": "What do you use *Gemini* for?", "cta": "Tell us below \u2193", "follow": "Follow for daily AI & tech news"}
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/CSS_code_on_a_screen_%28Unsplash%29.jpg",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mountain_View_%28CA%2C_USA%29%2C_Charleston_Road%2C_Google-Schild_--_2022_--_2896.jpg",
+   "allow_sa": true,
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Google told the"
+  },
+  {
+   "type": "card",
+   "card": "stat",
+   "at": "The code came",
+   "kicker": "Gemini 4",
+   "value": 2,
+   "suffix": " models",
+   "sub": "Hydrogen and Carbon: code copied",
+   "source": "Alphabet SEC filing"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/8255948/8255948-hd_2048_1080_24fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "fit": "fill",
+   "focus": 0.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "The attacker got"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/CAMPUS_-_Military_Data_Center_%2852106762896%29.jpg",
+   "credit": "Kecko / CC BY 2.0 / Wikimedia Commons",
+   "fit": "fill",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "It hit a"
+  },
+  {
+   "type": "photo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Gemini_Screenshot_%282026%29.png",
+   "credit": "SCREENSHOT: Google / Wikimedia Commons",
+   "fit": "fill",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "So is your"
+  },
+  {
+   "type": "video",
+   "src": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4",
+   "in": 1.0,
+   "credit": "STOCK VIDEO: Pexels",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "at": "Google says there's"
+  },
+  {
+   "type": "card",
+   "card": "end",
+   "at": "What do you",
+   "kicker": "Your take",
+   "text": "What do you use *Gemini* for?",
+   "cta": "Tell us below ↓",
+   "follow": "Follow for daily AI & tech news"
+  }
  ],
  "titles": [
-  {"style": "hook", "until": "code at Christmas", "kicker": "AI \u00b7 Google", "text": "Hackers stole *Gemini 4* code"},
-  {"style": "label", "at": "Google told the", "dur": 2.6, "kicker": "Form 8-K \u00b7 Dec 29", "text": "Google *told the SEC*"},
-  {"style": "label", "at": "The attacker got", "dur": 2.8, "kicker": "The way in", "text": "An employee's *credential*"},
-  {"style": "label", "at": "It hit a", "dur": 3.0, "kicker": "Dec 24\u201325", "text": "Test system, *access blocked*"},
-  {"style": "label", "at": "So is your", "dur": 2.2, "kicker": "Your data", "text": "Is *Gemini* still safe?"},
-  {"style": "label", "at": "Google says there's", "dur": 3.0, "kicker": "Google says", "text": "No sign of *user data* access"}
+  {
+   "style": "hook",
+   "until": "code at Christmas",
+   "kicker": "AI · Google",
+   "text": "Hackers stole *Gemini 4* code"
+  },
+  {
+   "style": "label",
+   "at": "Google told the",
+   "dur": 2.6,
+   "kicker": "Form 8-K · Dec 29",
+   "text": "Google *told the SEC*"
+  },
+  {
+   "style": "label",
+   "at": "The attacker got",
+   "dur": 2.8,
+   "kicker": "The way in",
+   "text": "An employee's *credential*"
+  },
+  {
+   "style": "label",
+   "at": "It hit a",
+   "dur": 3.0,
+   "kicker": "Dec 24–25",
+   "text": "Test system, *access blocked*"
+  },
+  {
+   "style": "label",
+   "at": "So is your",
+   "dur": 2.2,
+   "kicker": "Your data",
+   "text": "Is *Gemini* still safe?"
+  },
+  {
+   "style": "label",
+   "at": "Google says there's",
+   "dur": 3.0,
+   "kicker": "Google says",
+   "text": "No sign of *user data* access"
+  }
  ]
 }
