@@ -31,10 +31,8 @@
   {
    "type": "video",
    "src": "https://x.com/Tesla/status/2138675713834365309",
-   "in": 64.0,
+   "in": 64.5,
    "credit": "Tesla",
-   "fit": "fill",
-   "focus": 0.3,
    "zoom": [
     1.0,
     1.1
