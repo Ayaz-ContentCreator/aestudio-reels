@@ -1,0 +1,8 @@
+{"id": "find-2027-01-01-optimus", "find": [
+  {"probe": "https://x.com/Tesla/status/2138675713834365309", "in": 0, "sheet": true},
+  {"probe": "https://x.com/Tesla/status/2138675713834365309", "in": 60, "sheet": true},
+  {"probe": "https://x.com/Tesla/status/2138675713834365309", "in": 110, "sheet": true},
+  {"commons": "Tesla Optimus", "kind": "image"},
+  {"commons": "Optimus robot", "kind": "image"},
+  {"commons": "Tesla Optimus", "kind": "video"}
+]}
