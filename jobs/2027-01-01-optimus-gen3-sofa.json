@@ -1,0 +1,27 @@
+{
+ "id": "2027-01-01-optimus-gen3-sofa",
+ "voice": {"tts": "kokoro", "voice": "af_bella", "speed": 1.05},
+ "script": "Tesla's robots just carried a sofa by themselves. That's Tesla's claim in its new Optimus video on X. They also play soccer, sort groceries and step into a Cyber cab. Tesla says no human steers them remotely. But the video is edited, and nobody outside Tesla has checked. So when could you get one? Musk expects robots at scale around late twenty twenty-seven. Which chore would you hand over first? Tell us below.",
+ "music": {"url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/7f7c5ed2-4928-4831-bb76-73ec6dd24b1e/0813a358-dc47-4566-9322-df59310a2f63.wav", "gain_db": -13},
+ "display": [
+  {"match": "Cyber cab", "text": "Cybercab"},
+  {"match": "twenty twenty-seven", "text": "2027", "em": true}
+ ],
+ "emphasis": ["sofa", "soccer", "edited", "chore"],
+ "scenes": [
+  {"type": "video", "src": "https://x.com/Tesla/status/2138675713834365309", "in": 64.0, "credit": "Tesla", "fit": "fill", "focus": 0.3, "zoom": [1.0, 1.1]},
+  {"type": "video", "src": "https://videos.pexels.com/video-files/8165942/8165942-hd_1080_2048_25fps.mp4", "in": 1.0, "credit": "STOCK VIDEO: Pexels", "zoom": [1.0, 1.1], "at": "That's Tesla's claim"},
+  {"type": "video", "src": "https://x.com/Tesla/status/2138675713834365309", "in": 32.0, "credit": "Tesla", "fit": "fill", "focus": 0.42, "zoom": [1.0, 1.1], "at": "They also play"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Optimus_Tesla.jpg", "fit": "fill", "focus": [0.5, 0.35], "zoom": [1.0, 1.1], "at": "Tesla says no"},
+  {"type": "photo", "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Optimus_bot_at_Tesla_showroom_-_20251118_-_01.jpg", "fit": "fill", "focus": [0.5, 0.4], "zoom": [1.0, 1.1], "at": "But the video"},
+  {"type": "card", "card": "stat", "at": "So when could", "kicker": "Optimus at scale", "value": 4, "prefix": "Q", "suffix": " 2027", "sub": "when Musk expects useful robots made at scale", "source": "Elon Musk, Dec 3 shareholder meeting"},
+  {"type": "card", "card": "end", "at": "Which chore would", "kicker": "Your take", "text": "Which chore would you hand over *first?*", "cta": "Tell us below ↓", "follow": "Follow for daily AI & tech news"}
+ ],
+ "titles": [
+  {"style": "hook", "until": "sofa by themselves", "kicker": "Tech · Tesla", "text": "Tesla says robots moved this *sofa* alone"},
+  {"style": "label", "at": "That's Tesla's claim", "dur": 2.8, "kicker": "Tesla on X · Dec 31", "text": "New *Optimus Gen 3* video"},
+  {"style": "label", "at": "They also play", "dur": 3.0, "kicker": "Also shown", "text": "Soccer, groceries, *Cybercab*"},
+  {"style": "label", "at": "Tesla says no", "dur": 2.6, "kicker": "Tesla's claim", "text": "*No* remote control"},
+  {"style": "label", "at": "But the video", "dur": 2.8, "kicker": "Not verified", "text": "Edited, *no outside checks*"}
+ ]
+}
